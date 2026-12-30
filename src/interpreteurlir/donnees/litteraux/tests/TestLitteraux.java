@@ -1,4 +1,4 @@
-// Classe testée passé en abstract
+// Classe testÃ©e passÃ© en abstract
 ///**
 // * TestLitteraux.java                                    7 mai 2021
 // * IUT info1 2020-2021, pas de copyright, aucun droit
@@ -8,24 +8,24 @@
 //import interpreteurlir.donnees.litteraux.Litteral;
 //
 ///**  
-// * Test unitaires des constantes littérales de l'interpréteurlir
+// * Test unitaires des constantes littÃ©rales de l'interprÃ©teurlir
 // * @author Nicolas Caminade
 // * @author Sylvan Courtiol
 // * @author Pierre Debas
-// * @author Heïa Dexter
+// * @author HeÃ¯a Dexter
 // * @author Lucas Vabre
 // */
 //public class TestLitteraux {	
 //	
-//	/**  Jeux de littéraux pour test. */
+//	/**  Jeux de littÃ©raux pour test. */
 //	private static final Litteral[] VALIDES = {
-//			/* Caractères */
+//			/* CaractÃ¨res */
 //			new Litteral('a'),
 //			new Litteral('!'),
 //			new Litteral('\"'),
 //			new Litteral('1'),
 //			new Litteral('\t'),
-//			/* Chaînes */
+//			/* ChaÃ®nes */
 //			new Litteral("ceci est une chaine"),
 //			new Litteral("bonjour"),
 //			new Litteral(" bonjour "),
@@ -58,7 +58,7 @@
 //	public static void testGetValeur() {
 //		
 //		final Object[] VALEURS_ATTENDUES = {
-//			'a', '!', '\"', '1', '\t' ,"ceci est une chaîne", "bonjour",
+//			'a', '!', '\"', '1', '\t' ,"ceci est une chaÃ®ne", "bonjour",
 //			" bonjour ", "", " ", 123, -123, 0, 2147483647, 14.258, -14.128,
 //			0.0, Double.NaN, Double.NEGATIVE_INFINITY, Double.MAX_VALUE,
 //			Double.MIN_VALUE, Double.MIN_NORMAL, true, false, false, true, true,
@@ -75,14 +75,14 @@
 //				System.err.println("Echec du test a l'indice " + i);
 //			}
 //		}	
-//		System.out.println("==>test terminé\n");
+//		System.out.println("==>test terminÃ©\n");
 //	}
 //	
 //	/** test de toString */
 //	public static void testToString() {
 //		
 //		final String[] STRING_ATTENDUE = {
-//			"a", "!", "\"", "1", "\t", "ceci est une chaîne", "bonjour", 
+//			"a", "!", "\"", "1", "\t", "ceci est une chaÃ®ne", "bonjour", 
 //			" bonjour ", "", " ", "123", "-123", "0", "2147483647", "14.258",
 //			"-14.128", "0.0", "NaN", "-Infinity", "1.7976931348623157E308",
 //			"4.9E-324", "2.2250738585072014E-308", "true", "false", "false", 
@@ -99,7 +99,7 @@
 //				System.err.println("Echec du test a l'indice " + i);
 //			}
 //		}
-//		System.out.println("==>test terminé\n");
+//		System.out.println("==>test terminÃ©\n");
 //	}
 //	
 //	/** test de compareTo */
@@ -146,7 +146,7 @@
 //				System.err.println("Echec du test a l'indice " + i);
 //			}
 //		}
-//		System.out.println("Avec des types différents");
+//		System.out.println("Avec des types diffÃ©rents");
 //		
 //		for (int i = 0 ; i < VALIDES.length ; i++ ) {
 //			
@@ -157,12 +157,12 @@
 //				System.err.println("Echec du test a l'indice " + i);
 //			}
 //		}
-//		System.out.println("==>test terminé\n");
+//		System.out.println("==>test terminÃ©\n");
 //	}
 //	
 //	/**
 //	 * Lancement des test
-//	 * @param args non utilisé 
+//	 * @param args non utilisÃ© 
 //	 */
 //	public static void main(String[] args) {
 //		testGetValeur();

@@ -7,7 +7,7 @@ package interpreteurlir.donnees.litteraux;
 import interpreteurlir.InterpreteurException;
 
 /** 
- * Constante littérale de type booléen
+ * Constante littÃ©rale de type boolÃ©en
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -18,8 +18,8 @@ import interpreteurlir.InterpreteurException;
 public class Booleen extends Litteral {
 
     /** 
-     * Initialise ce booléen
-     * @param unBooleen valeur du booléen à construire
+     * Initialise ce boolÃ©en
+     * @param unBooleen valeur du boolÃ©en Ã  construire
      * @throws InterpreteurException si la condition n'est pas un
      *                               
      */
@@ -42,7 +42,7 @@ public class Booleen extends Litteral {
      */
     @Override
     public int compareTo(Litteral autre) {
-        return (Boolean)this.valeur == (Boolean)autre.valeur ? 0 : 1; // égalité
+        return (Boolean)this.valeur == (Boolean)autre.valeur ? 0 : 1; // Ã©galitÃ©
     }
 
 }

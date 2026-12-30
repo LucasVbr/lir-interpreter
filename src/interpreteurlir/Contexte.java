@@ -10,31 +10,31 @@ import interpreteurlir.donnees.*;
 import interpreteurlir.donnees.litteraux.*;
 
 /**
- * Le contexte contiens l'ensemble des variables définies au cours  d'un session
- * d'interpréteur LIR.
- * Il est le seul moyen d'accéder et modifier ces variables.
+ * Le contexte contiens l'ensemble des variables dÃ©finies au cours  d'un session
+ * d'interprÃ©teur LIR.
+ * Il est le seul moyen d'accÃ©der et modifier ces variables.
  * Il sert donc d'interface entre le programme et les variables.
- * L'accès à une variable se fait à partir d'un Identificateur.
- * Les variables sont listée par ordre alphabétique des identificateurs.
+ * L'accÃ¨s Ã  une variable se fait Ã  partir d'un Identificateur.
+ * Les variables sont listÃ©e par ordre alphabÃ©tique des identificateurs.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class Contexte {
     
-    /** Valeur par défaut pour une Chaine */
+    /** Valeur par dÃ©faut pour une Chaine */
     public static final Chaine CHAINE_DEFAUT = new Chaine("\"\"");
     
-    /** Valeur par défaut pour un Entier */
+    /** Valeur par dÃ©faut pour un Entier */
     public static final Entier ENTIER_DEFAUT = new Entier(0);
 
-    /** Listes des variables définies dans ce contexte */
+    /** Listes des variables dÃ©finies dans ce contexte */
     private ArrayList<Variable> variables;
     
     /**
-     * Initialise un contexte vide (aucune variable de définie)
+     * Initialise un contexte vide (aucune variable de dÃ©finie)
      */
     public Contexte() {
         super();
@@ -42,19 +42,19 @@ public class Contexte {
     }
     
     /**
-     * Affecte valeur à la variable dans le contexte 
+     * Affecte valeur Ã  la variable dans le contexte 
      * ayant pour identificateur id. 
-     * Si cette variable n'existe pas alors elle est créée 
-     * et référence dans le contexte.
-     * @param id identificateur typé de la Variable
-     * @param valeur valeur typée à affecter à la variable
+     * Si cette variable n'existe pas alors elle est crÃ©Ã©e 
+     * et rÃ©fÃ©rence dans le contexte.
+     * @param id identificateur typÃ© de la Variable
+     * @param valeur valeur typÃ©e Ã  affecter Ã  la variable
      * @throws InterpreteurException si Variable lance l'exception.
      *         {@link Variable#Variable(Identificateur, Litteral)}
      */
     public void ajouterVariable(Identificateur id, Litteral valeur) {
         int indexVar = indexVariable(id);
         
-        /* Ajout de variable absente à la fin */
+        /* Ajout de variable absente Ã  la fin */
         if (variables.size() == indexVar) {
             variables.add(indexVar, new Variable(id, valeur));
             return;
@@ -62,11 +62,11 @@ public class Contexte {
         // else
         
         Variable varAIndex = variables.get(indexVar);
-        /* Variable déjà présente */
+        /* Variable dÃ©jÃ  prÃ©sente */
         if (varAIndex.getIdentificateur().compareTo(id) == 0) {
             varAIndex.setValeur(valeur);
         } else {
-            /* Variable absente : ajout à son index trié */
+            /* Variable absente : ajout Ã  son index triÃ© */
             variables.add(indexVar, new Variable(id, valeur));
         }
     }   
@@ -74,9 +74,9 @@ public class Contexte {
     /**
      * Lecture de la valeur d'une variable du contexte.
      * @param id identificateur de la variable dont on veut la valeur
-     * @return Si la variable est définie alors sa valeur est retournée.
-     *         Sinon la valeur par défaut (CHAINE_DEFAUT ou ENTIER_DEFAUT) 
-     *         selon type de id est retournée.
+     * @return Si la variable est dÃ©finie alors sa valeur est retournÃ©e.
+     *         Sinon la valeur par dÃ©faut (CHAINE_DEFAUT ou ENTIER_DEFAUT) 
+     *         selon type de id est retournÃ©e.
      */
     public Litteral lireValeurVariable(Identificateur id) {
         Litteral valeur;
@@ -84,7 +84,7 @@ public class Contexte {
         if (variables.size() > indexVar
                 && variables.get(indexVar).getIdentificateur().compareTo(id) 
                    == 0) {
-            /* La variables est présente */
+            /* La variables est prÃ©sente */
             valeur = variables.get(indexVar).getValeur();
         } else if (id instanceof IdentificateurChaine) {
             valeur = CHAINE_DEFAUT;
@@ -97,12 +97,12 @@ public class Contexte {
     }
     
     /**
-     * Recherche de l'index théorique ou réel de la variable ayant id comme
+     * Recherche de l'index thÃ©orique ou rÃ©el de la variable ayant id comme
      * identificateur.
      * @param id identificateur dont on cherche l'index de la variable
      * @return index de la Variable ayant id comme identificateur. 
      *         Si la variable n'existe pas alors c'est l'index de la place
-     *         théorique de variable pour qu'elle soit triée qui est renvoyé.
+     *         thÃ©orique de variable pour qu'elle soit triÃ©e qui est renvoyÃ©.
      */
     private int indexVariable(Identificateur id) {
         int index;
@@ -120,7 +120,7 @@ public class Contexte {
      */
     @Override
     public String toString() {
-        final String MSG_VIDE = "aucune variable n'est définie\n";
+        final String MSG_VIDE = "aucune variable n'est dÃ©finie\n";
         int taille = variables.size();
         
         if (taille == 0) {
@@ -136,8 +136,8 @@ public class Contexte {
     }
     
     /**
-     * Remise à zéro du contexte.
-     * Efface toutes les variables mémorisée par le contexte.
+     * Remise Ã  zÃ©ro du contexte.
+     * Efface toutes les variables mÃ©morisÃ©e par le contexte.
      */
     public void raz() {
         variables.clear();

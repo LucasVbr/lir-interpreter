@@ -17,9 +17,9 @@ import static interpreteurlir.programmes.Etiquette.VALEUR_ETIQUETTE_MAX;
 import static interpreteurlir.programmes.Etiquette.VALEUR_ETIQUETTE_MIN;
 
 /** 
- * Enregistrement des lignes de code (instruction associée à une 
- * étiquette) et gestion de l'exécution des lignes de code dans 
- * l'ordre des étiquettes
+ * Enregistrement des lignes de code (instruction associÃ©e Ã  une 
+ * Ã©tiquette) et gestion de l'exÃ©cution des lignes de code dans 
+ * l'ordre des Ã©tiquettes
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -30,12 +30,12 @@ import static interpreteurlir.programmes.Etiquette.VALEUR_ETIQUETTE_MIN;
 public class Programme {
     
     private static final String ERREUR_INTERVALLE = "erreur dans l'intervalle "
-                                                    + "d'étiquettes"; 
+                                                    + "d'Ã©tiquettes"; 
     
-    /** Pile LIFO pour la gestion des étiquettes */
+    /** Pile LIFO pour la gestion des Ã©tiquettes */
     private Stack<Etiquette> compteurOrdinnal;
     
-    /** Détermine la poursuite d'exécution de ce programme */
+    /** DÃ©termine la poursuite d'exÃ©cution de ce programme */
     private boolean enExecution;
     
     private TreeMap<Etiquette, Instruction> lignesCode;
@@ -52,10 +52,10 @@ public class Programme {
     }
 
     /** 
-     * Remise à zero de ce programme
+     * Remise Ã  zero de ce programme
      * <p>
-     * Vide ce programme de toute lignes de code (instruction associée
-     * à une étiquette)
+     * Vide ce programme de toute lignes de code (instruction associÃ©e
+     * Ã  une Ã©tiquette)
      */
     public void raz() {
         lignesCode.clear();
@@ -63,16 +63,16 @@ public class Programme {
     }
 
     /** 
-     * Ajoute une ligne de code (instruction associée à une étiquette)
-     * à ce programme
+     * Ajoute une ligne de code (instruction associÃ©e Ã  une Ã©tiquette)
+     * Ã  ce programme
      * <p>
-     * Une ligne ajoutée à une même étiquette écrase le contenu associé
-     * à cette dernière
+     * Une ligne ajoutÃ©e Ã  une mÃªme Ã©tiquette Ã©crase le contenu associÃ©
+     * Ã  cette derniÃ¨re
      * 
-     * @param etiquette pour donner l'ordre d'exécution de ce programme
-     * @param instruction associée une étiquette à insérer dans ce 
+     * @param etiquette pour donner l'ordre d'exÃ©cution de ce programme
+     * @param instruction associÃ©e une Ã©tiquette Ã  insÃ©rer dans ce 
      *      programme
-     * @throws NullPointerException si l'étiquette ou l'instruction
+     * @throws NullPointerException si l'Ã©tiquette ou l'instruction
      *                              est nulle
      */
     public void ajouterLigne(Etiquette etiquette, Instruction instruction) {
@@ -103,19 +103,19 @@ public class Programme {
     }
 
     /** 
-     * Liste des lignes de code comprise entre les étiquettes de 
-     * début et les étiquettes de fin
+     * Liste des lignes de code comprise entre les Ã©tiquettes de 
+     * dÃ©but et les Ã©tiquettes de fin
      * <p>
      * S'il n'y aucune ligne de code dans l'intervalle, alors la
-     * chaîne renvoyée contient un message qui l'indique.
+     * chaÃ®ne renvoyÃ©e contient un message qui l'indique.
      * 
-     * @param debut étiquette à partir de laquelle le programme 
-     *              est listé
-     * @param fin   dernière étiquette associée à son contenu à lister
-     * @return la représentation texte des lignes de code comprise 
-     *         entre les étiquettes de début et les étiquettes de fin
-     * @throws InterpreteurException si fin est strictement inférieur 
-     *                               à debut
+     * @param debut Ã©tiquette Ã  partir de laquelle le programme 
+     *              est listÃ©
+     * @param fin   derniÃ¨re Ã©tiquette associÃ©e Ã  son contenu Ã  lister
+     * @return la reprÃ©sentation texte des lignes de code comprise 
+     *         entre les Ã©tiquettes de dÃ©but et les Ã©tiquettes de fin
+     * @throws InterpreteurException si fin est strictement infÃ©rieur 
+     *                               Ã  debut
      */
     public String listeBornee(Etiquette debut, Etiquette fin) {
         
@@ -145,19 +145,19 @@ public class Programme {
             }
         } while (lignesRestantes);
         
-        return aAfficher.toString().equals("") ? "aucune ligne à afficher\n"
+        return aAfficher.toString().equals("") ? "aucune ligne Ã  afficher\n"
                                                : aAfficher.toString();
     }
     
     /** 
-     * Efface les lignes de code comprises entre les étiquettes debut
+     * Efface les lignes de code comprises entre les Ã©tiquettes debut
      * et fin
      *
-     * @param debut étiquette à partir de laquelle le programme 
-     *              est à effacer
-     * @param fin   dernière étiquette associée à son contenu à effacer
-     * @throws InterpreteurException si fin est strictement inférieur 
-     *                               à debut 
+     * @param debut Ã©tiquette Ã  partir de laquelle le programme 
+     *              est Ã  effacer
+     * @param fin   derniÃ¨re Ã©tiquette associÃ©e Ã  son contenu Ã  effacer
+     * @throws InterpreteurException si fin est strictement infÃ©rieur 
+     *                               Ã  debut 
      */
     public void effacer(Etiquette debut, Etiquette fin) {
         
@@ -180,14 +180,14 @@ public class Programme {
     }
     
     /** 
-     * Arrête l'exécution du programme
+     * ArrÃªte l'exÃ©cution du programme
      */
     public void stop() {
         enExecution = false;
     }
     
     /**
-     * Boucle d'exécution du programme
+     * Boucle d'exÃ©cution du programme
      */
     private void execution() {
         Etiquette etiquetteCourante;
@@ -206,11 +206,11 @@ public class Programme {
     }
 
     /** 
-     * Lance l'exécution du programme à partir de l'étiquette
-     * passée en argument
+     * Lance l'exÃ©cution du programme Ã  partir de l'Ã©tiquette
+     * passÃ©e en argument
      * 
-     * @param etiquetteDepart étiquette à partir de laquelle
-     *                        l'exécution du programme est lancée
+     * @param etiquetteDepart Ã©tiquette Ã  partir de laquelle
+     *                        l'exÃ©cution du programme est lancÃ©e
      */
     public void lancer(Etiquette etiquetteDepart) {
         compteurOrdinnal.clear();
@@ -220,7 +220,7 @@ public class Programme {
     }
     
     /** 
-     * Lance l'exécution du programme à partir de l'étiquette
+     * Lance l'exÃ©cution du programme Ã  partir de l'Ã©tiquette
      * la plus petite
      */
     public void lancer() {
@@ -228,15 +228,15 @@ public class Programme {
     }
     
     /**
-     * Change le compteur ordinal avec l'étiquette argument
-     * @param destination étiquette où continuer l'exécution
+     * Change le compteur ordinal avec l'Ã©tiquette argument
+     * @param destination Ã©tiquette oÃ¹ continuer l'exÃ©cution
      * @throws ExecutionException si aucune instruction dans le programme
-     *                            n'a comme étiquette destination
+     *                            n'a comme Ã©tiquette destination
      */
     public void vaen(Etiquette destination) {
-        final String ERR_ETIQUETTE = "vaen impossible car l'étiquette " 
+        final String ERR_ETIQUETTE = "vaen impossible car l'Ã©tiquette " 
                                      + destination 
-                                     + " ne correspond à aucune instruction";
+                                     + " ne correspond Ã  aucune instruction";
         if (!lignesCode.containsKey(destination)) {
             throw new ExecutionException(ERR_ETIQUETTE);
         }
@@ -251,23 +251,23 @@ public class Programme {
     }
     
     /** 
-     * Appel une procédure en empilant l'étiquette de départ dans
+     * Appel une procÃ©dure en empilant l'Ã©tiquette de dÃ©part dans
      * le compteurOrdinal 
-     * @param depart étiquette du début de la procédure
+     * @param depart Ã©tiquette du dÃ©but de la procÃ©dure
      */
     public void appelProcedure(Etiquette depart) {
         compteurOrdinnal.push(depart);
     }
     
     /** 
-     * Retour d'une procédure en dépilant l'étiquette de départ dans
+     * Retour d'une procÃ©dure en dÃ©pilant l'Ã©tiquette de dÃ©part dans
      * le compteurOrdinal 
      * @throws ExecutionException lorsque retourProcedure vide le 
      *                            compteurOrdinnal
      */
     public void retourProcedure() {
-        final String ERREUR_RETOUR = "retour nécessite un appel de "
-                                     + "procédure au préalable";
+        final String ERREUR_RETOUR = "retour nÃ©cessite un appel de "
+                                     + "procÃ©dure au prÃ©alable";
         try {
             compteurOrdinnal.pop();
         } catch (EmptyStackException lancee) {

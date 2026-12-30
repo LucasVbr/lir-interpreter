@@ -11,14 +11,14 @@ import interpreteurlir.InterpreteurException;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class EssaiInterpreteurException {
 
     /**
      * Lancement des essais.
-     * @param args non utilisé
+     * @param args non utilisÃ©
      */
     public static void main(String[] args) {
         String[] messages = { 

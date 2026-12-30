@@ -7,37 +7,37 @@ package interpreteurlir.donnees.litteraux;
 import interpreteurlir.InterpreteurException;
 
 /**  
- * Constante littérale de type chaîne de caractères.
+ * Constante littÃ©rale de type chaÃ®ne de caractÃ¨res.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class Chaine extends Litteral {
         
-        /** Longueur maximale d'une chaîne */
+        /** Longueur maximale d'une chaÃ®ne */
         public static final int LG_MAX_CHAINE = 70;
         
-        /** Erreur chaîne trop longue */
+        /** Erreur chaÃ®ne trop longue */
         private static final String ERREUR_LG_MAX = 
-                "longueur maximale d'une chaîne dépassée";
+                "longueur maximale d'une chaÃ®ne dÃ©passÃ©e";
         
-        /** Erreur constante littéral chaîne invalide */
+        /** Erreur constante littÃ©ral chaÃ®ne invalide */
         private static final String ERREUR_INVALIDE = 
-                " n'est pas une constante de type chaîne";
+                " n'est pas une constante de type chaÃ®ne";
         
         /**
-         * initialise cette chaîne avec  une valeur par défaut.
+         * initialise cette chaÃ®ne avec  une valeur par dÃ©faut.
          */
         public Chaine() {
                 valeur = "";
         }
 
         /** 
-         * Initialise une chaîne avec la séquence 
-         * de caractères passée en argument.
-         * @param uneValeur valeur de la chaine à construire (entre guillemets)
+         * Initialise une chaÃ®ne avec la sÃ©quence 
+         * de caractÃ¨res passÃ©e en argument.
+         * @param uneValeur valeur de la chaine Ã  construire (entre guillemets)
          */
         public Chaine(String uneValeur) {
             uneValeur = uneValeur.trim();
@@ -54,9 +54,9 @@ public class Chaine extends Litteral {
         }
 
         /** 
-         * Prédicat de validité d'une constante littérale de type chaîne.
+         * PrÃ©dicat de validitÃ© d'une constante littÃ©rale de type chaÃ®ne.
          * @param uneValeur valeur aTester
-         * @return true si uneValeur est une chaîne sinon false
+         * @return true si uneValeur est une chaÃ®ne sinon false
          */
         public static boolean isChaine(String uneValeur) {
             uneValeur = uneValeur.trim();
@@ -65,11 +65,11 @@ public class Chaine extends Litteral {
         }
         
         /** 
-         * Concatène deux chaînes ensemble. Opération non commutative: 
+         * ConcatÃ¨ne deux chaÃ®nes ensemble. OpÃ©ration non commutative: 
          * a + b != b + a
-         * @param a une Chaîne
-         * @param b une autre Chaîne
-         * @return une nouvelle Chaîne.
+         * @param a une ChaÃ®ne
+         * @param b une autre ChaÃ®ne
+         * @return une nouvelle ChaÃ®ne.
          */
         public static Chaine concatener(Chaine a, Chaine b) {
             return new Chaine("\"" + a.valeur + b.valeur + "\"");

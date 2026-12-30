@@ -15,7 +15,7 @@ import static java.lang.Integer.MIN_VALUE;
 import static java.lang.Integer.MAX_VALUE;
 
 /** 
- * Tests des méthode de la classe Entier
+ * Tests des mÃ©thode de la classe Entier
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -25,7 +25,7 @@ import static java.lang.Integer.MAX_VALUE;
  */
 public class TestEntier {
 
-    /** Jeu d'entiers correctement instanciés à partir d'un entier */
+    /** Jeu d'entiers correctement instanciÃ©s Ã  partir d'un entier */
     private final Entier[] ENTIERS_INT = {
         new Entier(MIN_VALUE),
         new Entier(MAX_VALUE),
@@ -78,7 +78,7 @@ public class TestEntier {
                 "+",
         };
         
-        System.out.println("\tExécution du test de Entier(String)");
+        System.out.println("\tExÃ©cution du test de Entier(String)");
         for (int i = 0; i < INVALIDES.length; i++) {
             try {
                 new Entier(INVALIDES[i]);
@@ -90,10 +90,10 @@ public class TestEntier {
     }
     
     /** 
-     * Test unitaire de la méthode toString()
+     * Test unitaire de la mÃ©thode toString()
      */
     public void testToString() {
-        System.out.println("\tExécution du test de Entier(String)");
+        System.out.println("\tExÃ©cution du test de Entier(String)");
         for (int i = 0; i < INT_VALIDES.length; i ++) {
             assertTrue(ENTIERS_INT[i].toString()
                        .compareTo(Integer.toString(INT_VALIDES[i])) == 0);
@@ -101,12 +101,12 @@ public class TestEntier {
     }
     
     /** 
-     * Test unitaire de la méthode compareTo()
+     * Test unitaire de la mÃ©thode compareTo()
      */
     public void testCompareTo() {
         final Entier REF_MIN = new Entier(MIN_VALUE);
         final Entier REF_MAX = new Entier(MAX_VALUE);
-        System.out.println("\tExécution du test de compareTo()");
+        System.out.println("\tExÃ©cution du test de compareTo()");
         for (int i = 2; i < ENTIERS_INT.length; i++) {
             assertTrue(REF_MIN.compareTo(ENTIERS_INT[i]) < 0);
             assertTrue(REF_MAX.compareTo(ENTIERS_INT[i]) > 0);
@@ -118,7 +118,7 @@ public class TestEntier {
     }
     
     /** 
-     * Test unitaire de la méthode getValeur()
+     * Test unitaire de la mÃ©thode getValeur()
      */
     @SuppressWarnings("boxing")
     public void testGetValeur() {
@@ -135,14 +135,14 @@ public class TestEntier {
                 781,
                 179892,
         };
-        System.out.println("\tExécution du test de getValeur()");
+        System.out.println("\tExÃ©cution du test de getValeur()");
         for (int i = 0; i < ENTIERS_INT.length; i++) {
             assertTrue(ENTIERS_INT[i].getValeur().compareTo(ATTENDUS[i]) == 0);
         }
     }
     
     /** 
-     * Test unitaire de la méthode somme(Entier, Entier)
+     * Test unitaire de la mÃ©thode somme(Entier, Entier)
      */
     public void testSomme() {
         final Entier[] ATTENDUS = {
@@ -158,7 +158,7 @@ public class TestEntier {
                 new Entier(1562),
                 new Entier(359784),
         };
-        System.out.println("\tExécution du test de somme(Entier, Entier)");
+        System.out.println("\tExÃ©cution du test de somme(Entier, Entier)");
         for (int i = 0; i < ENTIERS_INT.length; i++) {
             assertTrue(somme(ENTIERS_INT[i], ENTIERS_INT[i])
                        .compareTo(ATTENDUS[i]) == 0);
@@ -166,11 +166,11 @@ public class TestEntier {
     }
     
     /** 
-     * Test unitaire de la méthode soustrait()
+     * Test unitaire de la mÃ©thode soustrait()
      */
     public void testSoustrait() {
         Entier zero = new Entier(0); 
-        System.out.println("\tExécution du test de soustrait(Entier, Entier)");
+        System.out.println("\tExÃ©cution du test de soustrait(Entier, Entier)");
         for (int i = 0; i < ENTIERS_INT.length; i++) {
             assertTrue(soustrait(ENTIERS_INT[i], ENTIERS_INT[i])
                        .compareTo(zero) == 0);
@@ -178,7 +178,7 @@ public class TestEntier {
     }
     
     /** 
-     * Test unitaire de la méthode multiplie()
+     * Test unitaire de la mÃ©thode multiplie()
      */
     public void testMultiplie() {
         final Entier[] ATTENDUS = {
@@ -194,7 +194,7 @@ public class TestEntier {
                 new Entier(781 * 781),
                 new Entier(179892 * 179892),
         };
-        System.out.println("\tExécution du test de multiplie(Entier, Entier)");
+        System.out.println("\tExÃ©cution du test de multiplie(Entier, Entier)");
         for (int i = 0; i < ENTIERS_INT.length; i++) {
             assertTrue(multiplie(ENTIERS_INT[i], ENTIERS_INT[i])
                        .compareTo(ATTENDUS[i]) == 0);
@@ -202,7 +202,7 @@ public class TestEntier {
     }
     
     /** 
-     * Test unitaire de la méthode quotient()
+     * Test unitaire de la mÃ©thode quotient()
      */
     public void testQuotient() {
         final Entier DIVISEUR = new Entier(2);
@@ -220,7 +220,7 @@ public class TestEntier {
                 new Entier(390),
                 new Entier(89946)
         };
-        System.out.println("\tExécution du test de quotient(Entier, Entier)");
+        System.out.println("\tExÃ©cution du test de quotient(Entier, Entier)");
         for (int i = 0; i < ENTIERS_INT.length; i++) {
             assertTrue(quotient(ENTIERS_INT[i], DIVISEUR)
                        .compareTo(ATTENDUS[i]) == 0);
@@ -228,11 +228,11 @@ public class TestEntier {
     }
     
     /** 
-     * Test unitaire de la méthode quotient()
+     * Test unitaire de la mÃ©thode quotient()
      */
     public void testQuotientParZero() {
         final Entier DIVISEUR = new Entier(0);
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "quotient(Entier, Entier) par 0");
         for (int i = 0; i < ENTIERS_INT.length; i++) {
             try {
@@ -245,7 +245,7 @@ public class TestEntier {
     }
     
     /** 
-     * Test unitaire de la méthode quotient()
+     * Test unitaire de la mÃ©thode quotient()
      */
     public void testReste() {
         final Entier DIVISEUR = new Entier(2);
@@ -263,7 +263,7 @@ public class TestEntier {
                 new Entier(1),
                 new Entier(0)
         };
-        System.out.println("\tExécution du test de reste(Entier, Entier)");
+        System.out.println("\tExÃ©cution du test de reste(Entier, Entier)");
         for (int i = 0; i < ENTIERS_INT.length; i++) {
             assertTrue(reste(ENTIERS_INT[i], DIVISEUR)
                        .compareTo(ATTENDUS[i]) == 0);
@@ -271,11 +271,11 @@ public class TestEntier {
     }
     
     /** 
-     * Test unitaire de la méthode quotient()
+     * Test unitaire de la mÃ©thode quotient()
      */
     public void testResteParZero() {
         final Entier DIVISEUR = new Entier(0);
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "reste(Entier, Entier) par 0");
         for (int i = 0; i < ENTIERS_INT.length; i++) {
             try {

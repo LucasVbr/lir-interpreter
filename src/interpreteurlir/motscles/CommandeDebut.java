@@ -9,14 +9,14 @@ import interpreteurlir.InterpreteurException;
 
 /**
  * La commande debut n'a aucun arguments.
- * Lors de son exécution :
- * <ul><li>tous les identificateurs du contexte sont supprimés</li>
- *     <li>toutes les lignes de programmes mémorisée sont effacées</li>
+ * Lors de son exÃ©cution :
+ * <ul><li>tous les identificateurs du contexte sont supprimÃ©s</li>
+ *     <li>toutes les lignes de programmes mÃ©morisÃ©e sont effacÃ©es</li>
  * </ul>
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class CommandeDebut extends Commande {
@@ -24,9 +24,9 @@ public class CommandeDebut extends Commande {
     /**
      * Initialise une commande debut qui est sans arguments 
      * et qui a besoin du contexte.
-     * @param arguments arguments de debut soit chaîne blanche ou vide
-     * @param contexte référence du contexte global
-     * @throws InterpreteurException si arguments n'est pas une chaîne blanche
+     * @param arguments arguments de debut soit chaÃ®ne blanche ou vide
+     * @param contexte rÃ©fÃ©rence du contexte global
+     * @throws InterpreteurException si arguments n'est pas une chaÃ®ne blanche
      * @throws NullPointerException si contexte ou arguments est null
      */
     public CommandeDebut(String arguments, Contexte contexte) {
@@ -40,7 +40,7 @@ public class CommandeDebut extends Commande {
     }
     
     /**
-     * Commande d'exécution de la commande.
+     * Commande d'exÃ©cution de la commande.
      * Efface le contexte.
      * @return false car aucun feedback afficher directement
      */

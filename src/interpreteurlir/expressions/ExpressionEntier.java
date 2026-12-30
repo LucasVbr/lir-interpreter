@@ -11,33 +11,33 @@ import interpreteurlir.donnees.IdentificateurEntier;
 import interpreteurlir.donnees.litteraux.Entier;
 
 /**
- * Expression de type Entier qui peut être calculer.
+ * Expression de type Entier qui peut Ãªtre calculer.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class ExpressionEntier extends Expression {
     
-    /** Liste des opérateurs possibles sur les entiers */
+    /** Liste des opÃ©rateurs possibles sur les entiers */
     private static final char[] OPERATEURS = {'+', '-', '*', '/', '%'};
     
-    /** message d'erreur de chaîne null ou vide */
+    /** message d'erreur de chaÃ®ne null ou vide */
     private static final String ERREUR_VIDE = 
-            "une expression ne peut être vide";
+            "une expression ne peut Ãªtre vide";
     
-    /** Erreur opérande attendue */
+    /** Erreur opÃ©rande attendue */
     private static final String OPERANDE_D_MANQUANT = 
-            " attend un opérande droit";
+            " attend un opÃ©rande droit";
     
 
     /**
-     * Initialise une expression de type Entier avec les liens nécessaires à son
+     * Initialise une expression de type Entier avec les liens nÃ©cessaires Ã  son
      * calcule.
      * @param texteExpression texte suivant la syntaxe d'une expression
      * @throws InterpreteurException si texteExpression n'est pas valide
-     *                               ou amène à une incohérence de type
+     *                               ou amÃ¨ne Ã  une incohÃ©rence de type
      */
     public ExpressionEntier(String texteExpression) {
         super();
@@ -51,7 +51,7 @@ public class ExpressionEntier extends Expression {
         
         aTraiter = texteExpression.trim();
         
-        /* Traitement d'une éventuelle affectation */
+        /* Traitement d'une Ã©ventuelle affectation */
         int indexEgal = aTraiter.indexOf('=');
         if (indexEgal > 0) {
             identificateursOperandes[INDEX_AFFECTATION] = 
@@ -61,7 +61,7 @@ public class ExpressionEntier extends Expression {
             aTraiter = aTraiter.substring(indexEgal + 1).trim();
         }
         
-        /* Repérage de l'opérateur et de l'opérande droite s'ils existent */
+        /* RepÃ©rage de l'opÃ©rateur et de l'opÃ©rande droite s'ils existent */
         int indexOperateur = detecterOperateur(aTraiter);
         gauche = aTraiter.trim();
         if (indexOperateur > 0) {
@@ -80,10 +80,10 @@ public class ExpressionEntier extends Expression {
     }
 
     /**
-     * Détecte la présence d'un opérateur dans cette expression et renvoie
+     * DÃ©tecte la prÃ©sence d'un opÃ©rateur dans cette expression et renvoie
      * sa position
-     * @param expression dont on cherche à connaître la position de l'opérande
-     * @return position sous forme d'entier, -1 si pas d'opérateur
+     * @param expression dont on cherche Ã  connaÃ®tre la position de l'opÃ©rande
+     * @return position sous forme d'entier, -1 si pas d'opÃ©rateur
      */
     private static int detecterOperateur(String expression) {
         for (int i = 1 ; i < expression.length() ; i++) {
@@ -98,9 +98,9 @@ public class ExpressionEntier extends Expression {
     }
 
     /**
-     * Initialise l'opérande à sa place dans l'expression.
-     * @param operande opérande à initialiser
-     * @param index de l'opérande
+     * Initialise l'opÃ©rande Ã  sa place dans l'expression.
+     * @param operande opÃ©rande Ã  initialiser
+     * @param index de l'opÃ©rande
      */
     private void initialiserOperande(String operande, int index) {
         if (INDEX_OPERANDE_G != index && INDEX_OPERANDE_D != index) {
@@ -124,14 +124,14 @@ public class ExpressionEntier extends Expression {
         Entier valeur;
         super.calculer();
         
-        /* Détermine opérandeGauche */
+        /* DÃ©termine opÃ©randeGauche */
         Identificateur idGauche = 
                 identificateursOperandes[INDEX_OPERANDE_G];
         Entier operandeG = (Entier)(idGauche == null 
                            ? litterauxOperandes[INDEX_OPERANDE_G] 
                            : contexteGlobal.lireValeurVariable(idGauche));
         
-        /* Détermine possible operandeDroite */
+        /* DÃ©termine possible operandeDroite */
         Identificateur idDroite = 
                 identificateursOperandes[INDEX_OPERANDE_D];
         Entier operandeD = null;
@@ -153,7 +153,7 @@ public class ExpressionEntier extends Expression {
                    default -> operandeG;
                    };
         
-        /* Affectation si nécessaire */
+        /* Affectation si nÃ©cessaire */
         if (identificateursOperandes[INDEX_AFFECTATION] != null) {
             contexteGlobal.ajouterVariable(
                     identificateursOperandes[INDEX_AFFECTATION], valeur);

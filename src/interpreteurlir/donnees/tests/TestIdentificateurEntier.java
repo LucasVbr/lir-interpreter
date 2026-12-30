@@ -21,7 +21,7 @@ import interpreteurlir.donnees.IdentificateurEntier;
  */
 public class TestIdentificateurEntier {
 
-    /** Jeu d'identificateurs d'entier correctement instanciés */
+    /** Jeu d'identificateurs d'entier correctement instanciÃ©s */
     private static IdentificateurEntier[] FIXTURE = {
             new IdentificateurEntier("a"),
             new IdentificateurEntier("A"),
@@ -41,11 +41,11 @@ public class TestIdentificateurEntier {
                 "  5alpha",
                 "$beta",
 
-                // Fait plus de 25 caractères
+                // Fait plus de 25 caractÃ¨res
                 "jeSuisUnTresLongIdentificateur", // 30 char
                 "jeSuisUnTresLongIdentifica",
 
-                // Espaces, caractères d'échapements, cas particulier
+                // Espaces, caractÃ¨res d'Ã©chapements, cas particulier
                 "id 3a",
                 "",
                 " ",

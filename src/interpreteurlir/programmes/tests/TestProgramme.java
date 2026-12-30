@@ -72,7 +72,7 @@ public class TestProgramme {
      * Test unitaire de {@link Programme#Programme()} 
      */
     public void testProgramme() {
-        System.out.println("\tExécution du test de Programme() : ");
+        System.out.println("\tExÃ©cution du test de Programme() : ");
         
         try {
             new Programme();
@@ -98,7 +98,7 @@ public class TestProgramme {
                 null
         };
         
-        System.out.println("\tExécution du test de ajouterLigne() : ");
+        System.out.println("\tExÃ©cution du test de ajouterLigne() : ");
         
         for (int i = 0; i < ETIQUETTES_INVALIDES.length; i++) {
             try {
@@ -134,7 +134,7 @@ public class TestProgramme {
                                      + "89 var $youpi = \"youpi lapin\"\n";
                 
         ajoutLigne();
-        System.out.println("\tExécution du test de toString() : ");
+        System.out.println("\tExÃ©cution du test de toString() : ");
         assertEquivalence(TEXTE_ATTENDU, programmeTest.toString());
     }
     
@@ -143,7 +143,7 @@ public class TestProgramme {
      */
     public void testRaz() {
         
-        System.out.println("\tExécution du test de raz() : ");
+        System.out.println("\tExÃ©cution du test de raz() : ");
         
         programmeTest.raz();
         assertEquivalence(programmeTest.toString(), "");
@@ -159,7 +159,7 @@ public class TestProgramme {
     public void testListeBornee() {
         
         final String[] TEXTES_ATTENDUS = {
-            "aucune ligne à afficher\n",
+            "aucune ligne Ã  afficher\n",
             "1 var $toto = \"toto\"\n"
                     + "5 var $agreuagreu = \"agreu\"\n"
                     + "10 var tata = 0 + 0\n"
@@ -181,7 +181,7 @@ public class TestProgramme {
         
         ajoutLigne();
         
-        System.out.println("\tExécution du test de listeBornee() : ");
+        System.out.println("\tExÃ©cution du test de listeBornee() : ");
         
         for (int i = 0; i < TEXTES_ATTENDUS.length; i++) {
             assertEquivalence(TEXTES_ATTENDUS[i], 
@@ -230,7 +230,7 @@ public class TestProgramme {
                 { new Etiquette(10000), new Etiquette(90) }
         };
         
-        System.out.println("\tExécution du test de effacer() : ");
+        System.out.println("\tExÃ©cution du test de effacer() : ");
         
         for (int i = 0; i < BORNES.length ; i++) {
             ajoutLigne();
@@ -255,7 +255,7 @@ public class TestProgramme {
      * @see TestInstructionStop#testExecuter()
      */
     public void testStop() {
-        System.out.println("\tExécution du test de Programme#stop() "
+        System.out.println("\tExÃ©cution du test de Programme#stop() "
                 + ": voir TestInstructionStop#testExecuter()");
     }
     
@@ -274,7 +274,7 @@ public class TestProgramme {
         
         ajoutLigne();
         
-        System.out.println("\tExécution du test de lancer(Etiquette) "
+        System.out.println("\tExÃ©cution du test de lancer(Etiquette) "
                            + "TEST INTERACTIF : ");
 
         for (int i = 0; i < ETIQUETTES_DEPART.length; i++) {
@@ -296,7 +296,7 @@ public class TestProgramme {
         
         ajoutLigne();
         
-        System.out.println("\tExécution du test de lancer() "
+        System.out.println("\tExÃ©cution du test de lancer() "
                 + "TEST INTERACTIF : ");
         System.out.println(programmeTest.toString());
         programmeTest.lancer();
@@ -308,14 +308,14 @@ public class TestProgramme {
      */
     public void testAppelProcedure() {
         
-        System.out.println("\tExécution du test de appelProcedure(Etiquette) "
+        System.out.println("\tExÃ©cution du test de appelProcedure(Etiquette) "
                            + ": ");
         
         /* Cas Valides */
         try {
             /* Simulation du lancement du programme */
             programmeTest.appelProcedure(new Etiquette(1));
-            /* Lancement de 2 procédures */
+            /* Lancement de 2 procÃ©dures */
             programmeTest.appelProcedure(new Etiquette(100));
             programmeTest.appelProcedure(new Etiquette(50));
         } catch (InterpreteurException lancee) {
@@ -327,7 +327,7 @@ public class TestProgramme {
             /* Simulation du lancement du programme */
             programmeTest.appelProcedure(new Etiquette(1));
             
-            /* Lancement de 2 procédures */
+            /* Lancement de 2 procÃ©dures */
             programmeTest.appelProcedure(new Etiquette(-30));
             programmeTest.appelProcedure(new Etiquette(10000000));
             echec();
@@ -341,11 +341,11 @@ public class TestProgramme {
     */
    public void testRetourProcedure() {
        
-       System.out.println("\tExécution du test de retourProcedure() : ");
+       System.out.println("\tExÃ©cution du test de retourProcedure() : ");
 
        // Simulation du lancement du programme
        programmeTest.appelProcedure(new Etiquette(1));
-       // Lancement de 2 procédures
+       // Lancement de 2 procÃ©dures
        programmeTest.appelProcedure(new Etiquette(100));
        programmeTest.appelProcedure(new Etiquette(50));
 
@@ -369,7 +369,7 @@ public class TestProgramme {
     * @see TestInstructionVaen#testExecuter()
     */
    public void testVaen() {
-       System.out.println("\tExécution du test de vaen(Etiquette) "
+       System.out.println("\tExÃ©cution du test de vaen(Etiquette) "
                           + ": voir TestInstructionVaen#testExecuter()");
       
    }

@@ -9,8 +9,8 @@ import interpreteurlir.InterpreteurException;
 import interpreteurlir.programmes.Etiquette;
 
 /** 
- * Démarre l'exécution d'un programme à partir de son plus petit numéro
- * d'étiquette.
+ * DÃ©marre l'exÃ©cution d'un programme Ã  partir de son plus petit numÃ©ro
+ * d'Ã©tiquette.
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -24,10 +24,10 @@ public class CommandeLance extends Commande {
 
     /** 
      * Initialise la commande lance avec ses arguments et le contexte
-     * @param arguments vide ou étiquette de lancement
-     * @param contexte référence du contexte global
-     * @throws InterpreteurException en cas d'erreur de syntaxe à
-     *                               la création d'une étiquette
+     * @param arguments vide ou Ã©tiquette de lancement
+     * @param contexte rÃ©fÃ©rence du contexte global
+     * @throws InterpreteurException en cas d'erreur de syntaxe Ã 
+     *                               la crÃ©ation d'une Ã©tiquette
      */
     public CommandeLance(String arguments, Contexte contexte) {
         super(arguments, contexte);
@@ -40,19 +40,19 @@ public class CommandeLance extends Commande {
     }
     
     /**
-     * Exécution de la commande :
-     * <ul><li>Lance le programme à partir de l'étiquette la plus 
+     * ExÃ©cution de la commande :
+     * <ul><li>Lance le programme Ã  partir de l'Ã©tiquette la plus 
      *         petite s'il n'y a pas d'argument</li>
-     *      <li>Lance le programme à partir de l'étiquette passée
-     *          en paramètre</li>
+     *      <li>Lance le programme Ã  partir de l'Ã©tiquette passÃ©e
+     *          en paramÃ¨tre</li>
      * </ul>
-     * @return true car un feedback est affiché
-     * @throws RuntimeException si un programme n'est pas référencé
+     * @return true car un feedback est affichÃ©
+     * @throws RuntimeException si un programme n'est pas rÃ©fÃ©rencÃ©
      *                          dans la classe {@link Commande}
      */
     public boolean executer() {
         
-        final String ERREUR = "erreur exécution";
+        final String ERREUR = "erreur exÃ©cution";
         
         if (programmeGlobal == null) {
             throw new RuntimeException(ERREUR);

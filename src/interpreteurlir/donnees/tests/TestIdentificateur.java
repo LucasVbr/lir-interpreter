@@ -1,4 +1,4 @@
-// Classe testée passé en abstract
+// Classe testÃ©e passÃ© en abstract
 
 ///**
 // * TestIdentificateur.java                                        8 mai 2021
@@ -21,7 +21,7 @@
 // */
 //public class TestIdentificateur {
 //    
-//    /** Jeu d'identificateurs correctement instanciés  */
+//    /** Jeu d'identificateurs correctement instanciÃ©s  */
 //    public static final Identificateur[] FIXTURE = {
 //        new Identificateur("b"),
 //        new Identificateur("A"),
@@ -46,7 +46,7 @@
 //            null,
 //            "",
 //
-//            // Fait au maximum 25 caractères
+//            // Fait au maximum 25 caractÃ¨res
 //            "$jeSuisUnTresLongIdentificateur", // 30 char
 //            "$jeSuisUnTresLongIdentifica",
 //
@@ -56,7 +56,7 @@
 //            " ",
 //            "$ ",
 //
-//            // caractères d'échapements
+//            // caractÃ¨res d'Ã©chapements
 //            "\t",
 //            "\n",
 //            "$\t",

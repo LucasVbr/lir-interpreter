@@ -55,12 +55,12 @@ public class TestCommandeLance {
             " motus 5800",
             "100000",
             "-4",
-            "$$$$£££"
+            "$$$$Â£Â£Â£"
         };
         
         Expression.referencerContexte(contexteTest);
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "CommandeLance#CommandeLance(String, Contexte)");
         
         for (int i = 0; i < ARGS_INVALIDES.length; i++) {
@@ -90,7 +90,7 @@ public class TestCommandeLance {
         //ecrireProgrammeTest();
         Expression.referencerContexte(contexteTest);
         
-        System.out.println("\tExécution du test de CommandeLance#executer()");
+        System.out.println("\tExÃ©cution du test de CommandeLance#executer()");
         for (int i = 0 ; i < FIXTURE.length ; i++) {
             try {
                 FIXTURE[i].executer();
@@ -102,6 +102,6 @@ public class TestCommandeLance {
             }
         }
         
-        // Tests valides faits en intégration
+        // Tests valides faits en intÃ©gration
     }
 }

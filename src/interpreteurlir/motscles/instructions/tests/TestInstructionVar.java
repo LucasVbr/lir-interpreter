@@ -15,12 +15,12 @@ import interpreteurlir.motscles.instructions.InstructionVar;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestInstructionVar {
     
-    /** jeu de données pour tests */
+    /** jeu de donnÃ©es pour tests */
     public static final String[] VALIDES = {
         "$toto = $tata", "entier=2+2", "$coucou = $toto + \"titi\"",
         "anneeNaissance = 1898"
@@ -34,7 +34,7 @@ public class TestInstructionVar {
             "bonjour", "", "$toto $tata",
         };
         
-        System.out.println("\tExécution du test de InstructionVar(String, "
+        System.out.println("\tExÃ©cution du test de InstructionVar(String, "
                            + "Contexte)");
         
         for (String aTester : EXPRESSIONS_INVALIDES) {
@@ -66,7 +66,7 @@ public class TestInstructionVar {
                 "var anneeNaissance = 1898"
         };
         
-        System.out.println("\tExécution du tes de toString()");
+        System.out.println("\tExÃ©cution du tes de toString()");
         for (int i = 0 ; i < VALIDES.length ; i++) {
             InstructionVar aTester = new InstructionVar(VALIDES[i], 
                                                         new Contexte());

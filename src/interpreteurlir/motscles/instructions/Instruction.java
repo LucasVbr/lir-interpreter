@@ -9,28 +9,28 @@ import interpreteurlir.expressions.Expression;
 import interpreteurlir.motscles.Commande;
 
 /**
- * Instruction du langage LIR. Chaque instruction se caractérise par une
- * expression et un contexte d'exécution
+ * Instruction du langage LIR. Chaque instruction se caractÃ©rise par une
+ * expression et un contexte d'exÃ©cution
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public abstract class Instruction extends Commande {
     
-    /** Expression qui sera exécutée par la commande */
+    /** Expression qui sera exÃ©cutÃ©e par la commande */
     protected Expression aExecuter;
     
     /**
-     * Initialise une instruction à partir du contexte d'éxécution et de
-     * l'expression à exécuter
-     * @param arguments expression qui sera exécutée
+     * Initialise une instruction Ã  partir du contexte d'Ã©xÃ©cution et de
+     * l'expression Ã  exÃ©cuter
+     * @param arguments expression qui sera exÃ©cutÃ©e
      * @param contexte global de l'application
      */
     public Instruction(String arguments, Contexte contexte) {
         super(arguments,contexte);
-        // arguments non utilisés pour Instruction générale
+        // arguments non utilisÃ©s pour Instruction gÃ©nÃ©rale
     }
 
     /*

@@ -34,10 +34,10 @@ public class TestInstructionRetour {
     /** Contexte global pour les tests */
     private final Contexte CONTEXTE = new Contexte();
     
-    /** Programme utilisé dans les tests */
+    /** Programme utilisÃ© dans les tests */
     private final Programme PROG_REFERENCE = new Programme();
     
-    /** Jeu de donnée d'InstructionRetour valides */
+    /** Jeu de donnÃ©e d'InstructionRetour valides */
     private final InstructionRetour[] FIXTURE = {
             new InstructionRetour("", CONTEXTE),
             new InstructionRetour("   ", CONTEXTE),
@@ -50,7 +50,7 @@ public class TestInstructionRetour {
      * {@link InstructionRetour#InstructionRetour(String, Contexte)}
      */
     public void testInstructionRetourStringContexte() {
-        System.out.println("\t Exécution du test de "
+        System.out.println("\t ExÃ©cution du test de "
                 + "InstructionRetour#InstructionRetour(String, Contexte)");
         
         final String[] ARGS_INVALIDES = {

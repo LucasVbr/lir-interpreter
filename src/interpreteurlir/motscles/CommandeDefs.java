@@ -9,12 +9,12 @@ import interpreteurlir.InterpreteurException;
 
 /**
  * La commande defs n'a aucun argument.
- * Lors de son exécution, elle affiche le contenu du contexte 
+ * Lors de son exÃ©cution, elle affiche le contenu du contexte 
  * (liste des identificateurs avec leurs valeurs)
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class CommandeDefs extends Commande {
@@ -22,9 +22,9 @@ public class CommandeDefs extends Commande {
     /**
      * Initialise une commande defs qui est sans arguments et qui a
      * besoin du contexte
-     * @param arguments arguments de defs soit chaîne blanche ou vide
-     * @param contexte référence du contexte global
-     * @throws InterpreteurException si arguments n'est pas une chaîne blanche
+     * @param arguments arguments de defs soit chaÃ®ne blanche ou vide
+     * @param contexte rÃ©fÃ©rence du contexte global
+     * @throws InterpreteurException si arguments n'est pas une chaÃ®ne blanche
      * @throws NullPointerException si contexte ou arguments est null
      */
     public CommandeDefs(String arguments, Contexte contexte) {
@@ -38,7 +38,7 @@ public class CommandeDefs extends Commande {
     }
 
     /**
-     * Commande d'exécution de la commande.
+     * Commande d'exÃ©cution de la commande.
      * Affiche le contexte (liste des identificateurs avec leurs valeurs).
      * @return true car l'affichage est un feedback directe de la commande
      */

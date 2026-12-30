@@ -15,7 +15,7 @@ import interpreteurlir.motscles.CommandeFin;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestCommandeFin {
@@ -24,7 +24,7 @@ public class TestCommandeFin {
      * Tests unitaires de {@link CommandeFin#CommandeFin(String, Contexte)}
      */
     public void testCommandeFinStringContexte() {
-        System.out.println("\tExécution du test de CommandeFin"
+        System.out.println("\tExÃ©cution du test de CommandeFin"
                            + "#CommandeFin(String, Contexte)");
         
         /* Tests Commande invalide */
@@ -52,10 +52,10 @@ public class TestCommandeFin {
      * Tests unitaires de {@link CommandeFin#executer()}
      */
     public void testExecuter() {
-        System.out.println("\tExécution du test de CommandeFin#executer()");
-        System.out.println("\tLe programme doit s'éteindre en affichant un "
+        System.out.println("\tExÃ©cution du test de CommandeFin#executer()");
+        System.out.println("\tLe programme doit s'Ã©teindre en affichant un "
                            + "message d'aurevoir :");
-        System.out.println("Test exécuter désactiver");
+        System.out.println("Test exÃ©cuter dÃ©sactiver");
         //fixture[0].executer();
     }
 }

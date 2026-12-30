@@ -9,7 +9,7 @@ import interpreteurlir.InterpreteurException;
 import interpreteurlir.programmes.Etiquette;
 
 /**
- * Instruction qui transfère l'execution au numéro étiquette spécifié.
+ * Instruction qui transfÃ¨re l'execution au numÃ©ro Ã©tiquette spÃ©cifiÃ©.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
@@ -19,18 +19,18 @@ import interpreteurlir.programmes.Etiquette;
  */
 public class InstructionVaen extends Instruction {
 
-    /** Etiquette à laquelle le programme doit se rendre */
+    /** Etiquette Ã  laquelle le programme doit se rendre */
     private Etiquette etiquette;
     
     /** 
-     * Initialise un saut de ligne avec une étiquette en argument.
-     * @param arguments Etiquette à laquelle le programme doit se rendre
+     * Initialise un saut de ligne avec une Ã©tiquette en argument.
+     * @param arguments Etiquette Ã  laquelle le programme doit se rendre
      * @param contexte  Contexte de la session de l'interpreteur LIR
      */
     public InstructionVaen(String arguments, Contexte contexte) {
         super(arguments, contexte);
         
-        final String ERREUR_ARG = "usage vaen <étiquette>";
+        final String ERREUR_ARG = "usage vaen <Ã©tiquette>";
         
         if (arguments.isBlank()) {
             throw new InterpreteurException(ERREUR_ARG);
@@ -49,14 +49,14 @@ public class InstructionVaen extends Instruction {
 
     /**
      * Execution de l'instruction :
-     * Réalise un saut à l'étiquette spécifiée.
-     * @return false car aucun feedback affiché directement
-     * @throws RuntimeException si un programme n'est pas référencé en membre
+     * RÃ©alise un saut Ã  l'Ã©tiquette spÃ©cifiÃ©e.
+     * @return false car aucun feedback affichÃ© directement
+     * @throws RuntimeException si un programme n'est pas rÃ©fÃ©rencÃ© en membre
      *                          de classe de Commande.
      */
     public boolean executer() {
         
-        final String ERREUR = "Le programme doit être référencé "
+        final String ERREUR = "Le programme doit Ãªtre rÃ©fÃ©rencÃ© "
                               + "dans la classe commande";
         
         if (programmeGlobal == null) {

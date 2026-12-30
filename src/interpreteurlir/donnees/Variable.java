@@ -10,7 +10,7 @@ import interpreteurlir.donnees.litteraux.Litteral;
 import interpreteurlir.InterpreteurException;
 
 /**
- * Associe un littéral à un identificateur
+ * Associe un littÃ©ral Ã  un identificateur
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -30,10 +30,10 @@ public class Variable extends Object implements Comparable<Variable> {
     
     /** 
      * Initialise une variable
-     * @param identificateur     associé à cette variable
-     * @param valeur associé à cette variable
-     * @throws InterpreteurException en cas d'incompatibilité entre 
-     *         l'identificateur et le type de la valeur à lui associer
+     * @param identificateur     associÃ© Ã  cette variable
+     * @param valeur associÃ© Ã  cette variable
+     * @throws InterpreteurException en cas d'incompatibilitÃ© entre 
+     *         l'identificateur et le type de la valeur Ã  lui associer
      */
     public Variable(Identificateur identificateur, Litteral valeur) {
         if (!isVariable(identificateur, valeur)) {
@@ -65,7 +65,7 @@ public class Variable extends Object implements Comparable<Variable> {
 
     /** 
      * Modifie la valeur de cette variable
-     * @param nouvelleValeur valeur à affecter à cette variable
+     * @param nouvelleValeur valeur Ã  affecter Ã  cette variable
      */
     public void setValeur(Litteral nouvelleValeur) {
         if (isVariable(identificateur, nouvelleValeur)) {

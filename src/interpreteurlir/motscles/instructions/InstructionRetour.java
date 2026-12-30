@@ -9,8 +9,8 @@ import interpreteurlir.ExecutionException;
 import interpreteurlir.InterpreteurException;
 
 /**
- * Instruction qui transfère l'exécution au numéro d'étiquette
- * appelant (continue en séquence après l'instruction procedure qui à généré
+ * Instruction qui transfÃ¨re l'exÃ©cution au numÃ©ro d'Ã©tiquette
+ * appelant (continue en sÃ©quence aprÃ¨s l'instruction procedure qui Ã  gÃ©nÃ©rÃ©
  * l'appel).
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -25,7 +25,7 @@ public class InstructionRetour extends Instruction {
      * Initialise une procedure qui est sans argument
      * @param arguments Argument de retour soit une chaine blanche ou vide
      * @param contexte  Contexte de la session de l'interpreteur LIR
-     * @throws InterpreteurException Si arguments n'est pas une chaîne blanche
+     * @throws InterpreteurException Si arguments n'est pas une chaÃ®ne blanche
      *                               ou vide.
      * @throws NullPointerException  Si contexte ou argument est null
      */
@@ -49,17 +49,17 @@ public class InstructionRetour extends Instruction {
     
     /**
      * Execution de l'instruction :
-     * Retour d'une procédure en séquence après l'instruction procédure
+     * Retour d'une procÃ©dure en sÃ©quence aprÃ¨s l'instruction procÃ©dure
      * appelante.
-     * @return false car aucun feedback affiché directement
-     * @throws RuntimeException si un programme n'est pas référencé en membre
+     * @return false car aucun feedback affichÃ© directement
+     * @throws RuntimeException si un programme n'est pas rÃ©fÃ©rencÃ© en membre
      *                          de classe de Commande.
-     * @throws ExecutionException Lorsque retour est exécuté alors qu'aucune
-     *                            Instruction procedure n'a été exécutée avant.
+     * @throws ExecutionException Lorsque retour est exÃ©cutÃ© alors qu'aucune
+     *                            Instruction procedure n'a Ã©tÃ© exÃ©cutÃ©e avant.
      */
     public boolean executer() {
         
-        final String ERREUR_REFERENCEMENT = "Le programme doit être référencé "
+        final String ERREUR_REFERENCEMENT = "Le programme doit Ãªtre rÃ©fÃ©rencÃ© "
                                             + "dans la classe commande";
 
         if (programmeGlobal == null) {

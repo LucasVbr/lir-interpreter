@@ -5,13 +5,13 @@
 package interpreteurlir;
 
 /**
- * Exception levée lors d'une erreur dans l'exécution d'un programme
- * dans l'interpréteurLIR.
+ * Exception levÃ©e lors d'une erreur dans l'exÃ©cution d'un programme
+ * dans l'interprÃ©teurLIR.
  * (Ex: division par 0)
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 @SuppressWarnings("serial")

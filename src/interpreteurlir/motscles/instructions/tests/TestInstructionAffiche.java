@@ -18,7 +18,7 @@ import interpreteurlir.motscles.instructions.InstructionAffiche;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestInstructionAffiche {
@@ -26,7 +26,7 @@ public class TestInstructionAffiche {
     /** Contexte d'execution pour jeux de tests */
     private static final Contexte CONTEXTE_GBL = new Contexte();
     
-    /** Jeu données valides pour test de InstructionAffiche */
+    /** Jeu donnÃ©es valides pour test de InstructionAffiche */
     private static final InstructionAffiche[] FIXTURE = {
         new InstructionAffiche("", CONTEXTE_GBL),
         new InstructionAffiche("   ", CONTEXTE_GBL),
@@ -36,7 +36,7 @@ public class TestInstructionAffiche {
         new InstructionAffiche("marcel + -3", CONTEXTE_GBL),
         new InstructionAffiche("$fraysse", CONTEXTE_GBL),
         new InstructionAffiche("$sanchis + \"coucou\"", CONTEXTE_GBL),
-        new InstructionAffiche("\"300000000000000000 ça passe\"", CONTEXTE_GBL)
+        new InstructionAffiche("\"300000000000000000 Ã§a passe\"", CONTEXTE_GBL)
     };
     
     /** 
@@ -48,7 +48,7 @@ public class TestInstructionAffiche {
         final String[] INVALIDES = {
             "a = b + c",
             "3 +",
-            "une chaine de plus de soixtante quinze caractères ne devrait pas"
+            "une chaine de plus de soixtante quinze caractÃ¨res ne devrait pas"
             + "pouvoir s'afficher parce qu'elle est trop longue !",
             "30000000000000000000000",
             "12aveyron",
@@ -56,7 +56,7 @@ public class TestInstructionAffiche {
         };
         
         Expression.referencerContexte(CONTEXTE_GBL);
-        System.out.println("\tExécution du test de InstructionAffiche(String"
+        System.out.println("\tExÃ©cution du test de InstructionAffiche(String"
                            + ", Contexte)");
         for (String argInvalide : INVALIDES) {
             try {
@@ -73,7 +73,7 @@ public class TestInstructionAffiche {
      */
     public static void testExecuter() {
         
-        System.out.println("\tExécution du test de executer()\nTEST VISUEL SUR "
+        System.out.println("\tExÃ©cution du test de executer()\nTEST VISUEL SUR "
                            + "CONSOLE :");
         
         Expression.referencerContexte(CONTEXTE_GBL);
@@ -99,10 +99,10 @@ public class TestInstructionAffiche {
             "affiche marcel + -3",
             "affiche $fraysse",
             "affiche $sanchis + \"coucou\"",
-            "affiche \"300000000000000000 ça passe\""
+            "affiche \"300000000000000000 Ã§a passe\""
         };
         
-        System.out.println("\tExécution du test de toString()");
+        System.out.println("\tExÃ©cution du test de toString()");
         for (int i = 0 ; i < FIXTURE.length ; i++) {
             assertTrue(FIXTURE[i].toString().compareTo(ATTENDUS[i]) == 0);
         }

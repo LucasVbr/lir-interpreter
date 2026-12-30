@@ -9,23 +9,23 @@ import interpreteurlir.InterpreteurException;
 import interpreteurlir.expressions.Expression;
 
 /**
- * Instruction de déclaration et d'affectation de variables. La syntaxe de
+ * Instruction de dÃ©claration et d'affectation de variables. La syntaxe de
  * cette expression est de la forme var identificateur = expression. Si
- * expression non renseignée, l'interpréteur affichera un message d'erreur ;
- * l'instruction doit effectuer systématiquement une affectation.
+ * expression non renseignÃ©e, l'interprÃ©teur affichera un message d'erreur ;
+ * l'instruction doit effectuer systÃ©matiquement une affectation.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class InstructionVar extends Instruction {
 
     /**
-     * Initialise une instruction var à partir de arguments.
-     * Le contexte sera modifié à l'exécution dde l'instruction.
-     * @param arguments expression à exécuter
-     * @param contexte global de l'interpréteur
+     * Initialise une instruction var Ã  partir de arguments.
+     * Le contexte sera modifiÃ© Ã  l'exÃ©cution dde l'instruction.
+     * @param arguments expression Ã  exÃ©cuter
+     * @param contexte global de l'interprÃ©teur
      */
     public InstructionVar(String arguments, Contexte contexte) {
         super(arguments, contexte);

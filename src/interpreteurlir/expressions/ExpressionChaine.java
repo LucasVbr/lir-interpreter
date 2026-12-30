@@ -10,34 +10,34 @@ import interpreteurlir.donnees.IdentificateurChaine;
 import interpreteurlir.donnees.litteraux.Chaine;
 
 /**
- * Expression de type Chaine qui peut être calculer.
+ * Expression de type Chaine qui peut Ãªtre calculer.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class ExpressionChaine extends Expression {
 
-    /** Opérateur possible pour ce type d'expression */
+    /** OpÃ©rateur possible pour ce type d'expression */
     private static final char OPERATEUR = '+';
     
     /**
      * Initialise une expression de type Chaine 
-     * avec les liens nécessaires à son calcul.
+     * avec les liens nÃ©cessaires Ã  son calcul.
      * @param texteExpression texte suivant la syntaxe d'une expression
      * @throws InterpreteurException si texteExpression n'est pas valide
-     *                               ou amène à une incohérence de type
+     *                               ou amÃ¨ne Ã  une incohÃ©rence de type
      */
     public ExpressionChaine(String texteExpression) {
         super();
-        final String MESSAGE_ERREUR = "une expression ne peut être vide";
+        final String MESSAGE_ERREUR = "une expression ne peut Ãªtre vide";
         
         String gauche;
         String droite;
         String aTraiter = texteExpression;
         
-        /* chaîne null ou blanche */
+        /* chaÃ®ne null ou blanche */
         if (aTraiter == null || aTraiter.isBlank()) {
             throw new InterpreteurException(MESSAGE_ERREUR);
         }
@@ -52,7 +52,7 @@ public class ExpressionChaine extends Expression {
             aTraiter = aTraiter.substring(indexEgal + 1);
         }
         
-        /* Traitement du nombre d'opérande */
+        /* Traitement du nombre d'opÃ©rande */
         int indexPlus = detecterCaractere(aTraiter, '+');
         gauche = aTraiter;
         if (indexPlus > -1) {
@@ -66,8 +66,8 @@ public class ExpressionChaine extends Expression {
     }
 
     /**
-     * Initialise l'opérande à sa place dans l'expression.
-     * @param operande représentation texte de l'opérande
+     * Initialise l'opÃ©rande Ã  sa place dans l'expression.
+     * @param operande reprÃ©sentation texte de l'opÃ©rande
      * @param index index de l'operande parmi INDEX_OPERANDE_G 
      *              et INDEX_OPERANDE_D
      * @throws IllegalArgumentException si index non valide
@@ -93,16 +93,16 @@ public class ExpressionChaine extends Expression {
     public Chaine calculer() {
         Chaine valeur;
         
-        super.calculer(); // exception levée si pas de contexte
+        super.calculer(); // exception levÃ©e si pas de contexte
         
-        /* Détermine opérandeGauche */
+        /* DÃ©termine opÃ©randeGauche */
         Identificateur idGauche = 
                 identificateursOperandes[INDEX_OPERANDE_G];
         Chaine operandeG = (Chaine)(idGauche == null 
                            ? litterauxOperandes[INDEX_OPERANDE_G] 
                            : contexteGlobal.lireValeurVariable(idGauche));
         
-        /* Détermine possible operandeDroite */
+        /* DÃ©termine possible operandeDroite */
         Identificateur idDroite = 
                 identificateursOperandes[INDEX_OPERANDE_D];
         Chaine operandeD = null;
@@ -116,7 +116,7 @@ public class ExpressionChaine extends Expression {
         valeur = operandeD == null ? operandeG 
                                    : Chaine.concatener(operandeG, operandeD);
         
-        /* Affectation si nécessaire */
+        /* Affectation si nÃ©cessaire */
         if (identificateursOperandes[INDEX_AFFECTATION] != null) {
             contexteGlobal.ajouterVariable(
                     identificateursOperandes[INDEX_AFFECTATION], valeur);

@@ -15,8 +15,8 @@ import java.util.Scanner;
 
 /** 
  * Instruction qui attend que l'utilisateur
- * entre une valeur sur l'entrée standard du type de l'identificateur argument
- * cette valeur sera affectée dans une variable ayant cet
+ * entre une valeur sur l'entrÃ©e standard du type de l'identificateur argument
+ * cette valeur sera affectÃ©e dans une variable ayant cet
  * identificateur dans le contexte.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -27,17 +27,17 @@ import java.util.Scanner;
 public class InstructionEntre extends Instruction {
     
     /** 
-     * Identificateur à affecter à partir de la valeur
-     * saisie à l'execution de cette instruction 
+     * Identificateur Ã  affecter Ã  partir de la valeur
+     * saisie Ã  l'execution de cette instruction 
      */
     private Identificateur id; 
 
     /** 
      * Initialise une instruction entre avec un
      * identificateur chaine ou entier en argument
-     * @param arguments représentation texte de l'indentificateur
+     * @param arguments reprÃ©sentation texte de l'indentificateur
      * @param contexte contexte pour l'enregistrement de la valeur
-     *                 saisie à l'execution
+     *                 saisie Ã  l'execution
      * @throws InterpreteurException si argument n'est pas
      *         un identificateur valide
      * @throws NullPointerException si contexte ou argument est null
@@ -59,17 +59,17 @@ public class InstructionEntre extends Instruction {
     
     /**
      * Execution de l'instruction :
-     * L'utilisateur saisi une valeur sur l'entrée standard qui sera affectée
-     * à une variable dans le contexte ayant comme identificateur celui
+     * L'utilisateur saisi une valeur sur l'entrÃ©e standard qui sera affectÃ©e
+     * Ã  une variable dans le contexte ayant comme identificateur celui
      * de l'instruction si le type est compatible
-     * @return false car aucun feedback affiché directement
+     * @return false car aucun feedback affichÃ© directement
      * @throws ExecutionException si la valeur saisie n'est pas compatible
      *         avec le type de l'identificateur de l'instruction  
      */
     public boolean executer() {
         
         final String MESSAGE_ERREUR_TYPE = "type saisi "
-                                           + "et type demandé incompatibles";
+                                           + "et type demandÃ© incompatibles";
         
         @SuppressWarnings("resource") // ne pas fermer sinon crash
         Scanner entree = new Scanner(System.in);

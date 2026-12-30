@@ -16,11 +16,11 @@ import interpreteurlir.programmes.Programme;
 
 /**
  * Tests unitaires de la commande d'effacement de lignes de codes pour 
- * l'interpréteur LIR.
+ * l'interprÃ©teur LIR.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestCommandeEfface {
@@ -54,7 +54,7 @@ public class TestCommandeEfface {
             "\'a\' : 99"
         };
         
-        System.out.println("\tExécution du test de CommandeEfface"
+        System.out.println("\tExÃ©cution du test de CommandeEfface"
                            + "(String, Contexte)");
         for (String aTester : INVALIDES) {
             try {
@@ -69,7 +69,7 @@ public class TestCommandeEfface {
     /** Test de executer() */
     public static void testExecuter() {
         
-        System.out.println("\tExécution du test d'executer()\nTest visuel :");
+        System.out.println("\tExÃ©cution du test d'executer()\nTest visuel :");
         Commande.referencerProgramme(PGM_TESTS);
         PGM_TESTS.ajouterLigne(new Etiquette(10), 
                 new InstructionAffiche("Bonjour", CONTEXTE_TESTS));

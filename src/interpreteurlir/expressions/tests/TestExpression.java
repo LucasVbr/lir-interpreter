@@ -16,7 +16,7 @@ import interpreteurlir.Contexte;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestExpression {
@@ -33,7 +33,7 @@ public class TestExpression {
         
         boolean[] resultatAttendu = { false, true, true, false };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                 + "Expression#referencerContexte(Contexte)");
         for (int numTest = 0 ; numTest < contextes.length ;  numTest++) {
             assertTrue(   Expression.referencerContexte(contextes[numTest]) 
@@ -73,7 +73,7 @@ public class TestExpression {
         
         final int INDEX_DEBUT_ENTIER = 12;
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "Expression#determinerTypeExpression(String)");
         
         for (int numTest = 0; numTest < TEXTE_EXPRESSION.length ; numTest++) {

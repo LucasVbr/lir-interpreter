@@ -13,7 +13,7 @@ import interpreteurlir.programmes.Programme;
 
 /**
  * Commande sauve prenant en argument le chemin du fichier 
- * (avec une extension .lir) dans lequel est enregistré le programme chargé.
+ * (avec une extension .lir) dans lequel est enregistrÃ© le programme chargÃ©.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
@@ -26,14 +26,14 @@ public class CommandeSauve extends Commande {
     private String cheminFichier;
     
     /**
-     * Initialise une commande sauve avec un chemin de fichier .lir passé en
+     * Initialise une commande sauve avec un chemin de fichier .lir passÃ© en
      * argument.
      * @param arguments chemin du fichier dans lequel 
-     *                  la sauvegarde sera effectuée
-     * @param contexte référence du contexte global
+     *                  la sauvegarde sera effectuÃ©e
+     * @param contexte rÃ©fÃ©rence du contexte global
      * @throws InterpreteurException si le chemin du fichier n'a pas 
      *                               l'extension .lir
-     *                               ou si arguments est chaîne blanche
+     *                               ou si arguments est chaÃ®ne blanche
      */
     public CommandeSauve(String arguments, Contexte contexte) {
         super(arguments, contexte);
@@ -52,22 +52,22 @@ public class CommandeSauve extends Commande {
     }
     
     /**
-     * Commande d'exécution de la commande.
-     * Sauvegarde le programme référencé dans la classe Commande
+     * Commande d'exÃ©cution de la commande.
+     * Sauvegarde le programme rÃ©fÃ©rencÃ© dans la classe Commande
      * dans le fichier de cette CommandeSauve.
      * @return false car aucun feedback afficher directement
      * @throws ExecutionException si l'enregistrement est impossible
-     * @throws RuntimeException si aucun programme référencé dans la classe
-     *                          Commande avec la méthode
+     * @throws RuntimeException si aucun programme rÃ©fÃ©rencÃ© dans la classe
+     *                          Commande avec la mÃ©thode
      *                          {@link Commande#referencerProgramme(Programme)}
      */
     @Override
     public boolean executer() {
         final String MSG_ERREUR = "impossible de sauvegarder le programme "
-                + "dans le fichier (le chemin est peut-être invalide)";
+                + "dans le fichier (le chemin est peut-Ãªtre invalide)";
         
         if (programmeGlobal == null) {
-            throw new RuntimeException("Programme non référencé dans Commande");
+            throw new RuntimeException("Programme non rÃ©fÃ©rencÃ© dans Commande");
         }
         
         PrintStream aEcrire = null;

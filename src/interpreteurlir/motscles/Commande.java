@@ -9,32 +9,32 @@ import interpreteurlir.InterpreteurException;
 import interpreteurlir.programmes.Programme;
 
 /**
- * Une commande (générale) n'a aucun comportement. 
+ * Une commande (gÃ©nÃ©rale) n'a aucun comportement. 
  * Voir les sous-classes pour les comportements.
- * Une commande contient tous les liens nécessaires à son exécution.
- * Une commande peut être exécutée.
+ * Une commande contient tous les liens nÃ©cessaires Ã  son exÃ©cution.
+ * Une commande peut Ãªtre exÃ©cutÃ©e.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public abstract class Commande {
     
-    /** référence du programme global */
+    /** rÃ©fÃ©rence du programme global */
     protected static Programme programmeGlobal;
     
-    /** référence du contexte possiblement manié directement par la commande */
+    /** rÃ©fÃ©rence du contexte possiblement maniÃ© directement par la commande */
     protected Contexte contexte;
 
     /**
      * Initialise une commande avec les liens dont elle a besoin pour 
-     * s'exécuter à partir des arguments. 
-     * Cependant la commande ne s'exécute pas à la construction.
-     * La commande a accès au contexte passé en argument.
-     * @param arguments chaîne de texte représentant les arguments
-     * @param contexte référence du contexte global
-     * @throws InterpreteurException est propagée si Commande la reçoit
+     * s'exÃ©cuter Ã  partir des arguments. 
+     * Cependant la commande ne s'exÃ©cute pas Ã  la construction.
+     * La commande a accÃ¨s au contexte passÃ© en argument.
+     * @param arguments chaÃ®ne de texte reprÃ©sentant les arguments
+     * @param contexte rÃ©fÃ©rence du contexte global
+     * @throws InterpreteurException est propagÃ©e si Commande la reÃ§oit
      * @throws NullPointerException si contexte ou arguments est null
      */
     public Commande(String arguments, Contexte contexte) {
@@ -43,26 +43,26 @@ public abstract class Commande {
             throw new NullPointerException();
         }
         
-        // arguments non utilisés dans Commande générale
+        // arguments non utilisÃ©s dans Commande gÃ©nÃ©rale
         this.contexte = contexte;
     }
     
     /**
-     * Commande d'exécution de la commande.
+     * Commande d'exÃ©cution de la commande.
      * @return true si la commande affiche un feedback directement sur la sortie
      *         standard, sinon false
      */
     public abstract boolean executer();
     
     /**
-     * Référence le programme pour accéder et modifier le programme chargé.
-     * Le référencement vaut pour toutes les commandes/instructions
+     * RÃ©fÃ©rence le programme pour accÃ©der et modifier le programme chargÃ©.
+     * Le rÃ©fÃ©rencement vaut pour toutes les commandes/instructions
      * et est possible une unique fois.
-     * @param aReferencer référence du programme global
-     * @return <ul><li>true si le programme a pu être référencé</li>
-     *             <li>true si aReferencer == programme déjà référencer</li>
+     * @param aReferencer rÃ©fÃ©rence du programme global
+     * @return <ul><li>true si le programme a pu Ãªtre rÃ©fÃ©rencÃ©</li>
+     *             <li>true si aReferencer == programme dÃ©jÃ  rÃ©fÃ©rencer</li>
      *             <li>false si aReferencer est null</li>
-     *             <li>false si un programme est déjà référencer</li>
+     *             <li>false si un programme est dÃ©jÃ  rÃ©fÃ©rencer</li>
      *         </ul>
      */
     public static boolean referencerProgramme(Programme aReferencer) {

@@ -11,7 +11,7 @@ import static interpreteurlir.programmes.Etiquette.*;
 
 /** 
  * Commande liste affiche les lignes de codes du programme,
- * soit dans leur intégralité, soit dans un intervalle donné
+ * soit dans leur intÃ©gralitÃ©, soit dans un intervalle donnÃ©
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -28,10 +28,10 @@ public class CommandeListe extends Commande {
     /** 
      * Initialise la commande liste avec ses arguments et le contexte
      * 
-     * @param arguments arguments vide ou contenant les étiquettes à afficher
-     * @param contexte référence du contexte global
+     * @param arguments arguments vide ou contenant les Ã©tiquettes Ã  afficher
+     * @param contexte rÃ©fÃ©rence du contexte global
      * @throws InterpreteurException en cas d'erreur de syntaxe lors
-     *                               de l'instanciation des étiquettes
+     *                               de l'instanciation des Ã©tiquettes
      */
     public CommandeListe(String arguments, Contexte contexte) {
         super(arguments, contexte);
@@ -39,10 +39,10 @@ public class CommandeListe extends Commande {
         final int ARGS_DEBUT = 0;
         final int   ARGS_FIN = 1;
         
-        final String ERREUR_INTERVALLE = "usage liste <étiquette_début>:"
-                                         + "<étiquette_fin> avec "
-                                         + "<étiquette_début> <= "
-                                         + "<étiquette_fin> ";
+        final String ERREUR_INTERVALLE = "usage liste <Ã©tiquette_dÃ©but>:"
+                                         + "<Ã©tiquette_fin> avec "
+                                         + "<Ã©tiquette_dÃ©but> <= "
+                                         + "<Ã©tiquette_fin> ";
         
         if (arguments.isBlank()) {
             debut = new Etiquette(VALEUR_ETIQUETTE_MIN);
@@ -65,17 +65,17 @@ public class CommandeListe extends Commande {
     }
 
     /**
-     * Exécution de la commande :
-     * <ul><li>Affiche les lignes de code du programme entre l'étiquette
-     *         de début et celle de fin passées en argument</li>
-     *      <li>Affiche l'intégralité des lignes de code du programme</li>
+     * ExÃ©cution de la commande :
+     * <ul><li>Affiche les lignes de code du programme entre l'Ã©tiquette
+     *         de dÃ©but et celle de fin passÃ©es en argument</li>
+     *      <li>Affiche l'intÃ©gralitÃ© des lignes de code du programme</li>
      * </ul>
-     * @return true car un feedback est affiché
-     * @throws RuntimeException si un programme n'est pas référencé
+     * @return true car un feedback est affichÃ©
+     * @throws RuntimeException si un programme n'est pas rÃ©fÃ©rencÃ©
      *                          dans la classe {@link Commande}
      */
     public boolean executer() {
-        final String ERREUR = "erreur exécution";
+        final String ERREUR = "erreur exÃ©cution";
         
         if (programmeGlobal == null) {
             throw new RuntimeException(ERREUR);

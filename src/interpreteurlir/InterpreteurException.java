@@ -5,19 +5,19 @@
 package interpreteurlir;
 
 /**
- * Exception levée lors d'une erreur dans l'interpreteur LIR.
+ * Exception levÃ©e lors d'une erreur dans l'interpreteur LIR.
  * (Erreur de syntaxe, erreur de types)
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 @SuppressWarnings("serial")
 public class InterpreteurException extends RuntimeException {
     
     /** 
-     * Une exception de syntaxe expliquée par un message
+     * Une exception de syntaxe expliquÃ©e par un message
      * @param message explication succincte de cette exception
      */
     public InterpreteurException(String message) {

@@ -9,30 +9,30 @@ import interpreteurlir.InterpreteurException;
 import interpreteurlir.expressions.Expression;
 
 /**
- * Affiche sur la sortie standard une expression passée en argument. Cette
+ * Affiche sur la sortie standard une expression passÃ©e en argument. Cette
  * expression ne doit pas contenir d'affectation. Si aucune expression n'est
- * passée en argument, effectue un retour à la ligne.
+ * passÃ©e en argument, effectue un retour Ã  la ligne.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class InstructionAffiche extends Instruction {
     
-    /** Erreur d'affectation illégale */
+    /** Erreur d'affectation illÃ©gale */
     private static final String AFFECTATION_ILLEGALE = 
                               "affectation impossible avec la commande affiche";
 
     /**
-     * Initialise cette InstructionAffiche à partir de son contexte global
-     * d'exécution et de l'expression passée en argument. Lève une exception
+     * Initialise cette InstructionAffiche Ã  partir de son contexte global
+     * d'exÃ©cution et de l'expression passÃ©e en argument. LÃ¨ve une exception
      * si cette expression contient une affectation.
-     * @param arguments contenant l'expression dont le résultat doit être
-     *        affiché.
+     * @param arguments contenant l'expression dont le rÃ©sultat doit Ãªtre
+     *        affichÃ©.
      * @param contexte global de la session d'interpreteurlir
-     * @throws InterpreteurException si la chaîne arguments contient un signe
-     *         égal en dehors d'un littéral de chaîne de caractères.
+     * @throws InterpreteurException si la chaÃ®ne arguments contient un signe
+     *         Ã©gal en dehors d'un littÃ©ral de chaÃ®ne de caractÃ¨res.
      */
     public InstructionAffiche(String arguments, Contexte contexte) {
         super(arguments, contexte);

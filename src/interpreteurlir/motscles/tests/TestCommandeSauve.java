@@ -34,7 +34,7 @@ public class TestCommandeSauve {
     /** Programme pour les tests */
     private Programme progGlobal = new Programme();
     
-    /** Jeu de donnée de commandeSauve valides pour les tests  */
+    /** Jeu de donnÃ©e de commandeSauve valides pour les tests  */
     private CommandeSauve[] fixture = {
         /* chemin valide */
         new CommandeSauve("monProgramme.lir", contexte),
@@ -42,7 +42,7 @@ public class TestCommandeSauve {
         new CommandeSauve("D:\\testInterpreteurLIR\\test1.lir", contexte),
         new CommandeSauve("  D:\\testInterpreteurLIR\\test2.lir\t", contexte),
         
-        /* chemin invalide à l'exécution*/
+        /* chemin invalide Ã  l'exÃ©cution*/
         new CommandeSauve("\\\\monProgramme.lir", contexte),
         new CommandeSauve("monPro//??!gr<>amme.lir", contexte),
         /* chemin inexistant */
@@ -68,7 +68,7 @@ public class TestCommandeSauve {
              "monProgramme"
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "CommandeSauve#CommandeSauve(String, Contexte)");
         
         for (String aTester : ARGS_INVALIDES) {
@@ -87,7 +87,7 @@ public class TestCommandeSauve {
             new CommandeSauve("D:\\testInterpreteurLIR\\test1.lir", contexte);
             new CommandeSauve("  D:\\testInterpreteurLIR\\test2.lir\t",
                               contexte);
-            /* chemin invalide à l'exécution*/
+            /* chemin invalide Ã  l'exÃ©cution*/
             new CommandeSauve("\\\\monProgramme.lir", contexte);
             new CommandeSauve("monPro//??!gr<>amme.lir", contexte);
             /* chemin inexistant */
@@ -108,7 +108,7 @@ public class TestCommandeSauve {
         final int INDEX_INVALIDES = 4;
         
         Commande.referencerProgramme(progGlobal);
-        System.out.println("\tExécution du test de CommandeSauve#executer()");
+        System.out.println("\tExÃ©cution du test de CommandeSauve#executer()");
         
         /* Tests des chemins invalides */
         for (int index = INDEX_INVALIDES ; index < fixture.length ; index++) {
@@ -147,7 +147,7 @@ public class TestCommandeSauve {
 
     /**
      * Lit un fichier et retourne le contenu entier du fichier
-     * @param cheminFichier chemin du fichier à lire
+     * @param cheminFichier chemin du fichier Ã  lire
      * @return contenu du fichier
      */
     private static String lireFichier(String cheminFichier) {
