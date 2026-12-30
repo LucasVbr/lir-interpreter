@@ -3,6 +3,8 @@
 An interpreter for LIR (_Langage IUT de Rodez_), a small BASIC-like language with French keywords, written in Java without any library.
 
 > Archived student project, made by a team of five in the first year of a computer science degree at IUT de Rodez (2020-2021). The subject was proposed by F. Barrios.
+>
+> It lives on as [**lir-lang**](https://github.com/LucasVbr/lir-lang), a port in Rust that gives the same output, with downloads for Linux and Windows and a [user guide](https://projects.lucasvbr.dev/lir-lang/) in English and French.
 
 ## Example
 
