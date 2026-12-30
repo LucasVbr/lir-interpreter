@@ -9,9 +9,9 @@ package interpreteurlir.donnees;
 import interpreteurlir.InterpreteurException;
 
 /**
- * Identificateur d'entier utilisé pour instancier des variables du même type.
+ * Identificateur d'entier utilisÃ© pour instancier des variables du mÃªme type.
  * Un identificateur entier commence par une lettre suivie d'au plus 24
- * caractère alphanumériques.
+ * caractÃ¨re alphanumÃ©riques.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
@@ -21,10 +21,10 @@ import interpreteurlir.InterpreteurException;
 public class IdentificateurEntier extends Identificateur {
 
     /**
-     * Instantiation de cet identificateur d'entier avec le nom spécifié 
-     * en argument. Lève une exception si l'identificateur n'est pas
+     * Instantiation de cet identificateur d'entier avec le nom spÃ©cifiÃ© 
+     * en argument. LÃ¨ve une exception si l'identificateur n'est pas
      * valide.
-     * @param identificateur à instancier
+     * @param identificateur Ã  instancier
      * @throws InterpreteurException si l'identificateur est invalide
      */
     public IdentificateurEntier(String identificateur) {
@@ -38,14 +38,14 @@ public class IdentificateurEntier extends Identificateur {
     }
 
     /**
-     * Prédicat attestant la validité de l'identificateur
+     * PrÃ©dicat attestant la validitÃ© de l'identificateur
      * 
      * Un identificateur d'entier est valide si
-     * - Il contient au maximum 24 caractères
+     * - Il contient au maximum 24 caractÃ¨res
      * - Commence obligatoirement par une lettre (majuscule ou minuscule)
      * - suivie uniquement de lettres (majuscule ou minuscule) ou de chiffres
      * 
-     * @param aTester à tester
+     * @param aTester Ã  tester
      * @return true si l'identificateur est bien un identificateur d'entier
      *                 false sinon
      */

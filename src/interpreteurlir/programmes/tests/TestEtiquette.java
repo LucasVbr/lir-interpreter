@@ -14,12 +14,12 @@ import interpreteurlir.programmes.Etiquette;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestEtiquette {
 
-    /** Jeu de données valides pour les tests */
+    /** Jeu de donnÃ©es valides pour les tests */
     private Etiquette[] fixture = {
             new Etiquette(Etiquette.VALEUR_ETIQUETTE_MIN),
             new Etiquette(10),
@@ -43,7 +43,7 @@ public class TestEtiquette {
      * Tests unitaires de {@link Etiquette#Etiquette(int)}
      */
     public void testEtiquetteInt() {
-        System.out.println("\tExécution du test de Etiquette#Etiquette(int)");
+        System.out.println("\tExÃ©cution du test de Etiquette#Etiquette(int)");
         
         final int[] INVALIDES = {
                 Integer.MIN_VALUE, -1, 0, 100000, Integer.MAX_VALUE
@@ -76,7 +76,7 @@ public class TestEtiquette {
      * Tests unitaires de {@link Etiquette#Etiquette(String)}
      */
     public void testEtiquetteString() {
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "Etiquette#Etiquette(String)");
         
         final String[] INVALIDES = {
@@ -112,7 +112,7 @@ public class TestEtiquette {
      * Tests unitaires de {@link Etiquette#toString()}
      */
     public void testToString() {
-        System.out.println("\tExécution du test de Etiquette#toString()");
+        System.out.println("\tExÃ©cution du test de Etiquette#toString()");
         
         final String[] TEXTE_ATTENDU = {
                 "1",
@@ -143,7 +143,7 @@ public class TestEtiquette {
      * Tests unitaires de {@link Etiquette#getValeur()}
      */
     public void testGetValeur() {
-        System.out.println("\tExécution du test de Etiquette#getValeur()");
+        System.out.println("\tExÃ©cution du test de Etiquette#getValeur()");
         
         final int[] VALEUR_ATTENDUE = {
                 1,
@@ -185,7 +185,7 @@ public class TestEtiquette {
                 new Etiquette(Etiquette.VALEUR_ETIQUETTE_MAX),        
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "Etiquette#compareTo(Etiquette)");
         
         /** Test croissant */
@@ -198,7 +198,7 @@ public class TestEtiquette {
             }
         }
         
-        /** Test décroissant */
+        /** Test dÃ©croissant */
         for (int reference = CROISSANTS.length - 1 ; 
                 reference > 0 ; 
                 reference--) {

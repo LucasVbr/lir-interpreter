@@ -1,4 +1,4 @@
-// Classe testée passé en abstract
+// Classe testÃ©e passÃ© en abstract
 
 ///**
 // * TestInstruction.java                                             9 mai 2021
@@ -17,7 +17,7 @@
 // * @author Nicolas Caminade
 // * @author Sylvan Courtiol
 // * @author Pierre Debas
-// * @author Heïa Dexter
+// * @author HeÃ¯a Dexter
 // * @author Lucas Vabre
 // */
 //public class TestInstruction {
@@ -26,7 +26,7 @@
 //     * Test unitaire de {@link Instruction#Instruction(String, Contexte)}
 //     */
 //    public static void testInstruction() {
-//        System.out.println("\tExécution du test de Instruction()");
+//        System.out.println("\tExÃ©cution du test de Instruction()");
 //        try {
 //            new Instruction("Bonjour", new Contexte());
 //        } catch (InterpreteurException lancee) {
@@ -38,7 +38,7 @@
 //     * Test unitaire de {@link Instruction#toString()}
 //     */
 //    public static void testToString() {
-//        System.out.println("\tExécution du test de toString()");
+//        System.out.println("\tExÃ©cution du test de toString()");
 //        Instruction aTester = new Instruction("Bonjour", new Contexte());
 //        assertEquivalence(aTester.toString(), "Instruction null");
 //    }

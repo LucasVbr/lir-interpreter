@@ -18,12 +18,12 @@ import interpreteurlir.expressions.ExpressionChaine;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestExpressionChaine {
     
-    /** Jeu de tests d'expression chaîne valides*/
+    /** Jeu de tests d'expression chaÃ®ne valides*/
     private ExpressionChaine[] fixture = {
         new ExpressionChaine("$chaine = \"texte\""),  
         new ExpressionChaine("$chaine=\"tata\""),
@@ -54,7 +54,7 @@ public class TestExpressionChaine {
             "tata + $toto",
             "\"chaine\" = $vie",
             "$chaine / \"tata\"",
-            "£", "$" 
+            "Â£", "$" 
         };
         
         final String[] VALIDES = {
@@ -74,7 +74,7 @@ public class TestExpressionChaine {
             "$chaine = \"ab+cd\"+$toto"
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                 + "ExpressionChaine#ExpressionChaine(String)");
         for (String texteArgs : INVALIDES) {
             try {
@@ -115,10 +115,10 @@ public class TestExpressionChaine {
             new Chaine("\"ab+cdvalToto\"")
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                 + "ExpressionChaine#calculer()");
         
-        /* Exception levée si contexte non référencé */
+        /* Exception levÃ©e si contexte non rÃ©fÃ©rencÃ© */
         try {
             fixture[0].calculer();
             echec();
@@ -126,7 +126,7 @@ public class TestExpressionChaine {
             // vide
         }
         
-        /* Création contexte (avec $toto = "valToto") et référencement */
+        /* CrÃ©ation contexte (avec $toto = "valToto") et rÃ©fÃ©rencement */
         Contexte contexteGlobal = new Contexte();
         contexteGlobal.ajouterVariable(new IdentificateurChaine("$toto"),
                                        new Chaine("\"valToto\""));
@@ -163,7 +163,7 @@ public class TestExpressionChaine {
             "$chaine = \"ab+cd\" + $toto",
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "ExpressionChaine#toString()");
         for (int numTest = 0 ; numTest < chaineAttendue.length ; numTest++) {
             assertEquivalence(chaineAttendue[numTest], 

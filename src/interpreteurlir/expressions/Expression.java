@@ -10,13 +10,13 @@ import interpreteurlir.donnees.Identificateur;
 import interpreteurlir.donnees.litteraux.Litteral;
 
 /**
- * Une expression contient tous les liens et données nécessaires à son calcul.
- * Une expression peut être calculée pour obtenir une valeur.
- * Elle peut affecter une valeur à une variable dans le contexte.
+ * Une expression contient tous les liens et donnÃ©es nÃ©cessaires Ã  son calcul.
+ * Une expression peut Ãªtre calculÃ©e pour obtenir une valeur.
+ * Elle peut affecter une valeur Ã  une variable dans le contexte.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public abstract class Expression {
@@ -30,29 +30,29 @@ public abstract class Expression {
     /** Index de de l'identificateur pour l'affectation */
     protected static final int INDEX_AFFECTATION = 2;
     
-    /** Index du premier symbole de l'opérateur */
+    /** Index du premier symbole de l'opÃ©rateur */
     protected static final int INDEX_OPERATEUR_G = 0;
     
-    /** Index du second symbole de l'opérateur */
+    /** Index du second symbole de l'opÃ©rateur */
     protected static final int INDEX_OPERATEUR_D = 1;
 
-    /** Contexte global pour accéder aux données. */
+    /** Contexte global pour accÃ©der aux donnÃ©es. */
     protected static Contexte contexteGlobal;
     
-    /** Identificateurs opérandes de cette l'expression */
+    /** Identificateurs opÃ©randes de cette l'expression */
     protected Identificateur[] identificateursOperandes;
     
-    /** Littéraux opérandes de cette expression */
+    /** LittÃ©raux opÃ©randes de cette expression */
     protected Litteral[] litterauxOperandes;
     
     /** 
-     * Opérateur de cette expression potentiellement 
-     * composé de plusieurs symboles 
+     * OpÃ©rateur de cette expression potentiellement 
+     * composÃ© de plusieurs symboles 
      */
     protected char[] operateur;
     
     /**
-     * Initialise une expression par défaut avec les liens nécessaires à
+     * Initialise une expression par dÃ©faut avec les liens nÃ©cessaires Ã 
      * son calcul.
      */
     protected Expression() {
@@ -69,15 +69,15 @@ public abstract class Expression {
     }
     
     /**
-     * Calculer la valeur de cette expression à ce moment précis.
-     * Peut accéder au contexte.
-     * @return un Litteral de valeur du résultat de l'expression
-     * @throws RuntimeException si le contexte n'est pas référencer 
+     * Calculer la valeur de cette expression Ã  ce moment prÃ©cis.
+     * Peut accÃ©der au contexte.
+     * @return un Litteral de valeur du rÃ©sultat de l'expression
+     * @throws RuntimeException si le contexte n'est pas rÃ©fÃ©rencer 
      *                          dans la classe Expression
      */
     public Litteral calculer() {
         if (contexteGlobal == null) {
-            throw new RuntimeException("Le contexte doit être référencé "
+            throw new RuntimeException("Le contexte doit Ãªtre rÃ©fÃ©rencÃ© "
                                        + "dans la classe Expression");
         }
         return null;  
@@ -118,14 +118,14 @@ public abstract class Expression {
     }
 
     /**
-     * Référence le contexte pour accéder aux variables lors du calcul.
-     * Le référencement vaut pour toutes les expressions 
+     * RÃ©fÃ©rence le contexte pour accÃ©der aux variables lors du calcul.
+     * Le rÃ©fÃ©rencement vaut pour toutes les expressions 
      * et est possible une unique fois.
-     * @param aReferencer référence du contexte global
-     * @return <ul><li>true si le contexte a pu être référencé</li>
-     *             <li>true si aReferencer == contexte déjà référencer</li>
+     * @param aReferencer rÃ©fÃ©rence du contexte global
+     * @return <ul><li>true si le contexte a pu Ãªtre rÃ©fÃ©rencÃ©</li>
+     *             <li>true si aReferencer == contexte dÃ©jÃ  rÃ©fÃ©rencer</li>
      *             <li>false si aReferencer est null</li>
-     *             <li>false si un contexte est déjà référencer</li>
+     *             <li>false si un contexte est dÃ©jÃ  rÃ©fÃ©rencer</li>
      *         </ul>
      */
     public static boolean referencerContexte(Contexte aReferencer) {
@@ -138,12 +138,12 @@ public abstract class Expression {
     }
     
     /**
-     * Détermine et créé une expression du bon type selon texteExpression.
+     * DÃ©termine et crÃ©Ã© une expression du bon type selon texteExpression.
      * Les types possibles sont ExpressionChaine ou ExpressionEntier.
      * @param texteExpression texte suivant la syntaxe d'une expression
-     * @return l'expression du bon type correspondant à texteExpression
+     * @return l'expression du bon type correspondant Ã  texteExpression
      * @throws InterpreteurException si texteExpression n'est pas valide
-     *                               ou amène à une incohérence de type
+     *                               ou amÃ¨ne Ã  une incohÃ©rence de type
      */
     public static Expression determinerTypeExpression(String texteExpression) {
         String aTraiter = texteExpression.trim();
@@ -155,10 +155,10 @@ public abstract class Expression {
     }
     
     /**
-     * Détermine l'index du caractère en dehors des constantes littérales
-     * @param aTraiter chaîne à traiter
-     * @param caractere opérateur à chercher hors guillemet
-     * @return index dans à traiter du plus sinon -1 si aucun plus
+     * DÃ©termine l'index du caractÃ¨re en dehors des constantes littÃ©rales
+     * @param aTraiter chaÃ®ne Ã  traiter
+     * @param caractere opÃ©rateur Ã  chercher hors guillemet
+     * @return index dans Ã  traiter du plus sinon -1 si aucun plus
      */
     public static int detecterCaractere(String aTraiter, char caractere) {
         char[] aTester = aTraiter.toCharArray();

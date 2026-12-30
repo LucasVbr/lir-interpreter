@@ -20,7 +20,7 @@ import interpreteurlir.donnees.IdentificateurChaine;
  * @author Lucas Vabre
  */
 public class TestIdentificateurChaine {
-    /** Jeu d'identificateurs de chaîne correctement instanciés */
+    /** Jeu d'identificateurs de chaÃ®ne correctement instanciÃ©s */
     private static IdentificateurChaine[] FIXTURE = {
             new IdentificateurChaine("$a"),
             new IdentificateurChaine("$A"),
@@ -42,7 +42,7 @@ public class TestIdentificateurChaine {
                 "9alpha",
                 "  5alpha",
 
-                // Fait au maximum 25 caractères
+                // Fait au maximum 25 caractÃ¨res
                 "$jeSuisUnTresLongIdentificateur", // 30 char
                 "$jeSuisUnTresLongIdentifica",
 
@@ -52,7 +52,7 @@ public class TestIdentificateurChaine {
                 " ",
                 "$ ",
 
-                // caractères d'échapements
+                // caractÃ¨res d'Ã©chapements
                 "\t",
                 "\n",
                 "$\t",
@@ -62,7 +62,7 @@ public class TestIdentificateurChaine {
                 "$",
                 "$1"
         };
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "IdentificateurEntier(String identificateur)");
         for(int noJeu = 0; noJeu < INVALIDE.length ; noJeu++) {
             try {
@@ -88,7 +88,7 @@ public class TestIdentificateurChaine {
                 "$jeSuisUnTresLongIdentifi"
         };
 
-        System.out.println("\tExécution du test de getNom()");
+        System.out.println("\tExÃ©cution du test de getNom()");
         for (int noJeu = 0 ; noJeu < NOM_VALIDES.length ; noJeu++) {
             assertEquivalence(NOM_VALIDES[noJeu], FIXTURE[noJeu].getNom());
         }

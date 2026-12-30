@@ -15,7 +15,7 @@ import interpreteurlir.motscles.CommandeDefs;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestCommandeDefs {
@@ -31,7 +31,7 @@ public class TestCommandeDefs {
      * Tests unitaires de {@link CommandeDefs#CommandeDefs(String, Contexte)}
      */
     public void testCommandeDefsStringContexte() {
-        System.out.println("\tExécution du test de CommandeDefs"
+        System.out.println("\tExÃ©cution du test de CommandeDefs"
                            + "#CommandeDefs(String, Contexte)");
         
         /* Tests Commande invalide */
@@ -59,7 +59,7 @@ public class TestCommandeDefs {
      * Tests unitaires de {@link CommandeDefs#executer()}
      */
     public void testExecuter() {
-        System.out.println("\tExécution du test de CommandeDefs#executer()");
+        System.out.println("\tExÃ©cution du test de CommandeDefs#executer()");
         for (CommandeDefs cmd : fixture) {
             System.out.println("Affichage du contexte :");
             assertTrue(cmd.executer());

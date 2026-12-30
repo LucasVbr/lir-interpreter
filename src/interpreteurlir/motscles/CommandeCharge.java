@@ -19,7 +19,7 @@ import java.io.InputStreamReader;
 import java.lang.reflect.InvocationTargetException;
 
 /** 
- * Charge les lignes de programme dans le fichier texte indiqué en argument
+ * Charge les lignes de programme dans le fichier texte indiquÃ© en argument
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -29,13 +29,13 @@ import java.lang.reflect.InvocationTargetException;
  */
 public class CommandeCharge extends Commande{
 
-    /** Chemin du fichier dans lequel sera le programme chargé */
+    /** Chemin du fichier dans lequel sera le programme chargÃ© */
     private String cheminFichier;
  
     /**
      * Initialise la commande Charge a partir de ses argument et 
-     * de son contexte passé en paramètre.
-     * @param arguments Chemin du fichier dans lequel sera le programme chargé
+     * de son contexte passÃ© en paramÃ¨tre.
+     * @param arguments Chemin du fichier dans lequel sera le programme chargÃ©
      * @param contexte  Contexte du programme
      * @throws InterpreteurException Si l'argument est null, vide,
      *                               contient uniquement des espaces ou
@@ -61,7 +61,7 @@ public class CommandeCharge extends Commande{
     /**
      * Charge le programme contenu dans le fichier de this
      * @return false car elle n'affiche aucun feedback directement
-     * @throws InterpreteurException Si le fichier a charger n'as pas été trouvé
+     * @throws InterpreteurException Si le fichier a charger n'as pas Ã©tÃ© trouvÃ©
      */
     public boolean executer() {
         
@@ -70,7 +70,7 @@ public class CommandeCharge extends Commande{
         /* Chemin du fichier */
         String nomFichier = new File(cheminFichier).getAbsolutePath();
         
-        /* Fichier logique en entrée */
+        /* Fichier logique en entrÃ©e */
         BufferedReader entree;
         
         entree = null;
@@ -88,13 +88,13 @@ public class CommandeCharge extends Commande{
     }
 
     /**
-     * Analyse chaque ligne de l'entrée et les ajoute dans programme global
-     * @param entree Tampon du fichier à lire
-     * @throws IOException Problème de lecture du fichier
+     * Analyse chaque ligne de l'entrÃ©e et les ajoute dans programme global
+     * @param entree Tampon du fichier Ã  lire
+     * @throws IOException ProblÃ¨me de lecture du fichier
      */
     private void analyserFichier(BufferedReader entree) throws IOException {
         
-        /* Index de la ligne découpée */
+        /* Index de la ligne dÃ©coupÃ©e */
         final int ETIQUETTE = 0;
         final int MOT_CLE = 1;
         final int ARGUMENT = 2;
@@ -135,18 +135,18 @@ public class CommandeCharge extends Commande{
     }
 
     /**
-     * Sépare la ligne en etiquette/mot clé/argument
+     * SÃ©pare la ligne en etiquette/mot clÃ©/argument
      * @param ligneLue 
      * @return Tableau comportant en :
-     *         <ul><li>indice 1 : l'étiquette</li>
-     *             <li>indice 2 : mot clé</li>
+     *         <ul><li>indice 1 : l'Ã©tiquette</li>
+     *             <li>indice 2 : mot clÃ©</li>
      *             <li>indice 3 : argument</li></ul>
-     * @throws InterpreteurException Si la ligne ne contient pas les 2 éléments:
+     * @throws InterpreteurException Si la ligne ne contient pas les 2 Ã©lÃ©ments:
      *                               <ul><li>Etiquette</li>
-     *                                   <li>Mot clé</li></ul>
+     *                                   <li>Mot clÃ©</li></ul>
      */
     private static String[] splitter(String ligneLue) {
-        /* Sépare l'étiquette, la commande et l'argument */
+        /* SÃ©pare l'Ã©tiquette, la commande et l'argument */
         String[] ligne = ligneLue.split(" ", 3);
         
         if (ligne.length < 2) {

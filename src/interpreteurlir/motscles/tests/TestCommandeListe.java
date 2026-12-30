@@ -91,7 +91,7 @@ public class TestCommandeListe {
             "1:100000"
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                 + "CommandeListe#CommandeListe(String, Contexte)");
         
         for (int i = 0; i < ARGS_INVALIDES.length; i++) {
@@ -133,7 +133,7 @@ public class TestCommandeListe {
         Commande.referencerProgramme(programmeTest);
         Expression.referencerContexte(contexteTest);
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "CommandeListe#executer()");
         
         for (int i = 0 ; i < FIXTURE.length ; i++) {

@@ -9,7 +9,7 @@ package interpreteurlir.donnees;
 import interpreteurlir.InterpreteurException;
 
 /**
- * Identificateur de chaîne
+ * Identificateur de chaÃ®ne
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
@@ -19,7 +19,7 @@ import interpreteurlir.InterpreteurException;
 public class IdentificateurChaine extends Identificateur {
 
     /**
-     * Instantiation d'identificateur de chaîne
+     * Instantiation d'identificateur de chaÃ®ne
      * @param identificateur a instancier
      * @throws InterpreteurException si l'identificateur est invalide
      */
@@ -34,8 +34,8 @@ public class IdentificateurChaine extends Identificateur {
     }
 
     /**
-     * Prédicat attestant la validité de l'identificateur
-     * @param identificateur à tester
+     * PrÃ©dicat attestant la validitÃ© de l'identificateur
+     * @param identificateur Ã  tester
      * @return true si l'identificateur est bien un identificateur d'entier
      *                 false sinon
      */

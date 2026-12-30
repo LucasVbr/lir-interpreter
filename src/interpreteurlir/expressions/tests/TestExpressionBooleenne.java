@@ -15,7 +15,7 @@ import interpreteurlir.expressions.ExpressionBooleenne;
 import static info1.outils.glg.Assertions.*;
 
 /** 
- * Tests unitaires des méthodes de la classe ExpressionBooleenne
+ * Tests unitaires des mÃ©thodes de la classe ExpressionBooleenne
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -132,13 +132,13 @@ public class TestExpressionBooleenne {
     public void testExpressionBooleenne() {
         
         final String[] INVALIDES = {
-            /* Pas d'opérateur */
+            /* Pas d'opÃ©rateur */
             "",
             "2 5",
             "\"John Doe\"",
             "\"Foo bar\" $serpillere",
             "entier -20",
-            /* Opérateurs invalides */
+            /* OpÃ©rateurs invalides */
             "-89 + 67",
             "-8979 % 7",
             "35 * 12",
@@ -146,7 +146,7 @@ public class TestExpressionBooleenne {
             "65 - 74",
             "\"Foo bar\" + $serpillere",
             "ab >> cd",
-            /* Expressions logiques avec opérateurs invalides */
+            /* Expressions logiques avec opÃ©rateurs invalides */
             "78 < =  45",
             "entier > = 56",
             "\"Foo bar\" < > $serpillere",
@@ -154,19 +154,19 @@ public class TestExpressionBooleenne {
             "78 => 45",
             "32 =< 61",
             "32 == 61",
-            /* Plus de 2 opérandes et 1 opérateur */
+            /* Plus de 2 opÃ©randes et 1 opÃ©rateur */
             "65 <> 45 = 45",
             "entier > 85 && 45 = 12",
             "entier <= 85 || 45 <> 12",
-            /* Caractères entre les opérandes et l'opérateur */
+            /* CaractÃ¨res entre les opÃ©randes et l'opÃ©rateur */
             "\"Foo bar\"  . > $serpillere",
             "\"Foo bar\"  < _ $serpillere",
             "\"Foo bar\" + $balai > serpillere",
-            /* opérande manquant */
+            /* opÃ©rande manquant */
             ">= entier",
             "entier =",
             "<>",
-            /* Incompatibilité entre types d'opérandes */
+            /* IncompatibilitÃ© entre types d'opÃ©randes */
             "\"Foo bar\" > serpillere",
             "serpillere <> \"Foo bar\"",
             "15 > $coucou",
@@ -174,7 +174,7 @@ public class TestExpressionBooleenne {
             "$coucou = entier"
         };
 
-        System.out.println("\tExécution du test de ExpressionBooleenne()");
+        System.out.println("\tExÃ©cution du test de ExpressionBooleenne()");
         
         for (String aTester : INVALIDES) {
             try {
@@ -311,7 +311,7 @@ public class TestExpressionBooleenne {
                 new Chaine("\"WinDesign\""));
         Expression.referencerContexte(contexteGlobal);
 
-        System.out.println("\tExécution du test de Calculer()");
+        System.out.println("\tExÃ©cution du test de Calculer()");
         for (int numTest = 0 ; numTest < VALEUR_ATTENDU_ID.length ; numTest++) {
             assertEquivalence(VALEUR_ATTENDU_ID[numTest], 
                               FIXTURE_ID[numTest].calculer().getValeur());
@@ -362,7 +362,7 @@ public class TestExpressionBooleenne {
      * Tests unitaire de {@link ExpressionBooleenne#toString()}
      */
     public void testToString() {
-        System.out.println("\tExécution du test de toString()");
+        System.out.println("\tExÃ©cution du test de toString()");
         
         final String[] ATTENDU_L = {
                 "1 = 1",

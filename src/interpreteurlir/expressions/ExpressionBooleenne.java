@@ -17,49 +17,49 @@ import interpreteurlir.donnees.IdentificateurEntier;
 import interpreteurlir.donnees.litteraux.*;
 
 /** 
- * Expression de type Booleen qui peut être évaluée.
+ * Expression de type Booleen qui peut Ãªtre Ã©valuÃ©e.
  * <p>
- * Syntaxe d'une expression logique : opérande1 oprel opérande2
+ * Syntaxe d'une expression logique : opÃ©rande1 oprel opÃ©rande2
  * <p>
- * Les expressions logiques concerneront donc toujours deux opérandes
- * séparés par un opérateur relationnel (notation infixe). Un opérande
+ * Les expressions logiques concerneront donc toujours deux opÃ©randes
+ * sÃ©parÃ©s par un opÃ©rateur relationnel (notation infixe). Un opÃ©rande
  * est soit une constante, soit un identificateur.
  * <p>
- * L'’opérateur relationnel oprel est un symbole parmi : {@code = <> < <= > >=}
+ * L'â€™opÃ©rateur relationnel oprel est un symbole parmi : {@code = <> < <= > >=}
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class ExpressionBooleenne extends Expression {
     
-    /** Liste des opérateurs relationnels utilisés */
+    /** Liste des opÃ©rateurs relationnels utilisÃ©s */
     private static char[] OPERATEURS = { '<', '>', '=' };
     
-    private static final String ERREUR_ARGUMENT = "une expression ne peut être "
+    private static final String ERREUR_ARGUMENT = "une expression ne peut Ãªtre "
                                                   + "vide";
     private static final String ERREUR_SYNTAXE = 
-                                     "usage <opérande1> <oprel> <opérande2> \n"
-                                   + "avec oprel comme opérateur relationnel "
+                                     "usage <opÃ©rande1> <oprel> <opÃ©rande2> \n"
+                                   + "avec oprel comme opÃ©rateur relationnel "
                                    + "un des symboles suivants : <> < <= > >="
-                                   + "et comme opérandes des constantes, "
+                                   + "et comme opÃ©randes des constantes, "
                                    + "ou alors des identificateurs";
-    private static final String ERREUR_TYPE = "opérande invalide "
+    private static final String ERREUR_TYPE = "opÃ©rande invalide "
                                               + "ou type incompatible";
-    private static final String ERREUR_OPERATEUR = "opérateur inconnu";
+    private static final String ERREUR_OPERATEUR = "opÃ©rateur inconnu";
     
             
     /** 
      * Initialise une expression de type Booleen avec les liens 
-     * nécessaires à son calcul.
+     * nÃ©cessaires Ã  son calcul.
      * 
-     * @param texteExpression l'expression booléenne lue sous forme 
-     *                        de chaîne
+     * @param texteExpression l'expression boolÃ©enne lue sous forme 
+     *                        de chaÃ®ne
      * @throws InterpreteurException si l'expression est vide ou les
-     *                               types des opérandes sont incompatibles
-     *                               ou si l'opérande droit est manquant
+     *                               types des opÃ©randes sont incompatibles
+     *                               ou si l'opÃ©rande droit est manquant
      */
     public ExpressionBooleenne(String texteExpression) {
         super();
@@ -96,14 +96,14 @@ public class ExpressionBooleenne extends Expression {
     }
 
     /**
-     * Affecte les symboles de l'opérateur à partir des index de indexOperateur
-     * correspondant à des caractères dans aTraiter.
-     * @param aTraiter chaîne contenant les opérateurs
-     * @param indexOperateurs index des symboles de l'opérateur.
-     * @return tableau d'index avec l'index de début de l'opérateur en indice 0
-     *         et l'index de la fin de l'opérateur en indice 1.
-     *         Les index peuvent être égaux.
-     * @throws InterpreteurException si les symboles de l'opérateur ne
+     * Affecte les symboles de l'opÃ©rateur Ã  partir des index de indexOperateur
+     * correspondant Ã  des caractÃ¨res dans aTraiter.
+     * @param aTraiter chaÃ®ne contenant les opÃ©rateurs
+     * @param indexOperateurs index des symboles de l'opÃ©rateur.
+     * @return tableau d'index avec l'index de dÃ©but de l'opÃ©rateur en indice 0
+     *         et l'index de la fin de l'opÃ©rateur en indice 1.
+     *         Les index peuvent Ãªtre Ã©gaux.
+     * @throws InterpreteurException si les symboles de l'opÃ©rateur ne
      *                               se suivent pas dans aTraiter
      *                               
      */
@@ -133,9 +133,9 @@ public class ExpressionBooleenne extends Expression {
     }
 
     /**
-     * Prédicat de validité de concordance des symboles 
-     * de l'opérateur à faire un opérateur valide
-     * @return true si opérateur formé par les symboles est valide, false sinon
+     * PrÃ©dicat de validitÃ© de concordance des symboles 
+     * de l'opÃ©rateur Ã  faire un opÃ©rateur valide
+     * @return true si opÃ©rateur formÃ© par les symboles est valide, false sinon
      */
     private boolean isOperateurValide() {
         
@@ -161,11 +161,11 @@ public class ExpressionBooleenne extends Expression {
     }
 
     /**
-     * Prédicat de validité de compatibilité 
-     * entre les opérandes gauche et droite
-     * @param gauche opérande gauche
-     * @param droit opérande droit
-     * @return true si deux opérandes sont de même type
+     * PrÃ©dicat de validitÃ© de compatibilitÃ© 
+     * entre les opÃ©randes gauche et droite
+     * @param gauche opÃ©rande gauche
+     * @param droit opÃ©rande droit
+     * @return true si deux opÃ©randes sont de mÃªme type
      *         sinon false
      */
     private static boolean isMemeType(String gauche, String droit) {
@@ -179,11 +179,11 @@ public class ExpressionBooleenne extends Expression {
     
 
     /** 
-     * Détecte les opérateurs d'une expression logique
-     * @param aTraiter chaine dont on cherche les opérateurs
-     * @return les indexes de début et de fin du premier et unique
-     *         opérateur trouvé
-     * @throws InterpreteurException s'il l'opérateur est invalide
+     * DÃ©tecte les opÃ©rateurs d'une expression logique
+     * @param aTraiter chaine dont on cherche les opÃ©rateurs
+     * @return les indexes de dÃ©but et de fin du premier et unique
+     *         opÃ©rateur trouvÃ©
+     * @throws InterpreteurException s'il l'opÃ©rateur est invalide
      *                               ou inexistant
      */
     private static int[] detecterOperateurs(String aTraiter) {
@@ -219,7 +219,7 @@ public class ExpressionBooleenne extends Expression {
     }
 
     /**
-     * Initialise l'opérande à sa place dans l'Expression.
+     * Initialise l'opÃ©rande Ã  sa place dans l'Expression.
      * @param operande 
      * @param index
      * @throws IllegalArgumentException si index invalide
@@ -261,11 +261,11 @@ public class ExpressionBooleenne extends Expression {
     }
 
     /**
-     * Calcule la valeur de l'expression selon l'opérateur 
-     * à partir de l'opérande gauche et droite
-     * Les opérande doivent être du même type.
-     * @param gauche opérande gauche
-     * @param droite opérande droite
+     * Calcule la valeur de l'expression selon l'opÃ©rateur 
+     * Ã  partir de l'opÃ©rande gauche et droite
+     * Les opÃ©rande doivent Ãªtre du mÃªme type.
+     * @param gauche opÃ©rande gauche
+     * @param droite opÃ©rande droite
      * @return true si expression true sinon false
      */
     private boolean calculAvecOperateur(Litteral gauche, Litteral droite) {

@@ -17,7 +17,7 @@ import interpreteurlir.programmes.Programme;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestCommandeDebut {
@@ -33,7 +33,7 @@ public class TestCommandeDebut {
      * Tests unitaires de {@link CommandeDebut#CommandeDebut(String, Contexte)}
      */
     public void testCommandeDebutStringContexte() {
-        System.out.println("\tExécution du test de CommandeDebut"
+        System.out.println("\tExÃ©cution du test de CommandeDebut"
                            + "#CommandeDebut(String, Contexte)");
         
         /* Tests Commande invalide */
@@ -62,7 +62,7 @@ public class TestCommandeDebut {
      */
     public void testExecuter() {
         Commande.referencerProgramme(new Programme());
-        System.out.println("\tExécution du test de CommandeDebut#executer()");
+        System.out.println("\tExÃ©cution du test de CommandeDebut#executer()");
         for (CommandeDebut cmd : fixture) {
             assertFalse(cmd.executer());
         }

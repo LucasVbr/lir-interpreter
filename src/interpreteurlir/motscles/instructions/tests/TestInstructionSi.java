@@ -21,7 +21,7 @@ import static info1.outils.glg.Assertions.*;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestInstructionSi {
@@ -32,11 +32,11 @@ public class TestInstructionSi {
     /** programme pour les tests */
     private Programme prog = new Programme();
     
-    /** Jeu de donnée d'instruction si vaen valides pour les tests*/
+    /** Jeu de donnÃ©e d'instruction si vaen valides pour les tests*/
     private InstructionSi[] fixture = {
         new InstructionSi("45 = 2 vaen 15", contexte),
         new InstructionSi("age >= 130 vaen 1000", contexte),
-        new InstructionSi("$prenom <>\"défaut\" vaen 16", contexte),
+        new InstructionSi("$prenom <>\"dÃ©faut\" vaen 16", contexte),
         new InstructionSi("resultat    < 20 vaen 17", contexte),
         new InstructionSi("resultat < moyenne vaen 18", contexte),
         new InstructionSi("age > 20 vaen   19", contexte),
@@ -56,7 +56,7 @@ public class TestInstructionSi {
             " entier < index",
             "vaen 1050",
             "age = 10 vaen",
-            " $prenom = \"défaut\" va 10",
+            " $prenom = \"dÃ©faut\" va 10",
             "$prenom <> $nom  goto 45",
             "$prenom <> $nom  vaen dix",
             "$prenom != $nom  vaen 45",
@@ -67,7 +67,7 @@ public class TestInstructionSi {
             "\"dix\" = 10 vaen 4500",
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "InstructionSi#InstructionSi(String, Contexte)");
         
         for (String aTester : ARGS_INVALIDES) {
@@ -82,7 +82,7 @@ public class TestInstructionSi {
         try {
             new InstructionSi("45 = 2 vaen 15", contexte);
             new InstructionSi("age >= 130 vaen 1000", contexte);
-            new InstructionSi("$prenom <>\"défaut\" vaen 15", contexte);
+            new InstructionSi("$prenom <>\"dÃ©faut\" vaen 15", contexte);
             new InstructionSi("resultat    < 20 vaen 15", contexte);
             new InstructionSi("resultat < moyenne vaen 15", contexte);
             new InstructionSi("age > 20 vaen   15", contexte);
@@ -103,7 +103,7 @@ public class TestInstructionSi {
         final String[] ATTENDU = {
             "si 45 = 2 vaen 15",
             "si age >= 130 vaen 1000",
-            "si $prenom <> \"défaut\" vaen 16",
+            "si $prenom <> \"dÃ©faut\" vaen 16",
             "si resultat < 20 vaen 17",
             "si resultat < moyenne vaen 18",
             "si age > 20 vaen 19",
@@ -112,7 +112,7 @@ public class TestInstructionSi {
             "si -5 <= 0 vaen 21",
             "si resultat < 20 vaen 22",
         };
-        System.out.println("\tExécution du test de InstructionSi#toString()");
+        System.out.println("\tExÃ©cution du test de InstructionSi#toString()");
         
         for (int numTest = 0 ; numTest < ATTENDU.length ; numTest++) {
             assertEquivalence(ATTENDU[numTest], fixture[numTest].toString());
@@ -160,7 +160,7 @@ public class TestInstructionSi {
             -3, // saut en 22
         };
         
-        System.out.println("\tExécution du test de InstructionSi#executer()");
+        System.out.println("\tExÃ©cution du test de InstructionSi#executer()");
         
         for (int numTest = 0 ; numTest < VALEUR_ATTENDU.length ; numTest++) {
             /* initialisation du contexte */

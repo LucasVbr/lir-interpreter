@@ -15,7 +15,7 @@ import interpreteurlir.donnees.litteraux.*;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestContexte {
@@ -29,7 +29,7 @@ public class TestContexte {
      * Tests unitaires de {@link Contexte#Contexte()}
      */
     public void testContexte() {
-        System.out.println("\tExécution du test de Contexte#Contexte()");
+        System.out.println("\tExÃ©cution du test de Contexte#Contexte()");
         try {
             new Contexte();  
         } catch (Exception e) {
@@ -46,7 +46,7 @@ public class TestContexte {
                 new IdentificateurChaine("$chaine"), // ajout dans liste vide
                 new IdentificateurEntier("entier"), // ajout fin
                 new IdentificateurChaine("$zoro"),  // ajout milieu
-                // modif variable présente
+                // modif variable prÃ©sente
                 new IdentificateurChaine("$chaine"), // ajout dans liste vide
                 new IdentificateurEntier("entier"), // ajout fin
                 new IdentificateurChaine("$zoro"),  // ajout milieu
@@ -57,7 +57,7 @@ public class TestContexte {
         Litteral[] valeur = {
                 new Chaine("\"blabla\""),
                 new Entier(25),
-                new Chaine("\"Zoro le héro\""),
+                new Chaine("\"Zoro le hÃ©ro\""),
                 
                 new Chaine("\"viveLa Vie\""),
                 new Entier(-1),
@@ -66,7 +66,7 @@ public class TestContexte {
                 new Chaine("\"lol\""),
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                 + "Contexte#ajouterVariable(Identificateur, Litteral)");
         
         for (int numAjout = 0 ; numAjout < id.length ; numAjout++) {
@@ -83,12 +83,12 @@ public class TestContexte {
      */
     public void testToString() {
         String[] chaineAttendue = {
-                "aucune variable n'est définie\n",
-                "aucune variable n'est définie\n",
-                "aucune variable n'est définie\n",
+                "aucune variable n'est dÃ©finie\n",
+                "aucune variable n'est dÃ©finie\n",
+                "aucune variable n'est dÃ©finie\n",
         };
         
-        System.out.println("\tExécution du test de Contexte#toString()");
+        System.out.println("\tExÃ©cution du test de Contexte#toString()");
         for (int numTest = 0 ; numTest < chaineAttendue.length ; numTest++) {
             assertEquivalence(fixture[numTest].toString(),
                               chaineAttendue[numTest]);
@@ -99,26 +99,26 @@ public class TestContexte {
      * Tests unitaires de {@link Contexte#raz()}
      */
     public void testRaz() {
-        String toStringVide = "aucune variable n'est définie\n";
+        String toStringVide = "aucune variable n'est dÃ©finie\n";
         
         // fixture 0 est vide
         
-        // fixture 1 a 3 éléments à vider
+        // fixture 1 a 3 Ã©lÃ©ments Ã  vider
         fixture[1].ajouterVariable(new IdentificateurChaine("$chaine"), 
                                    new Chaine("\"blabla\""));
         fixture[1].ajouterVariable(new IdentificateurEntier("entier"), 
                                    new Entier(25));
         fixture[1].ajouterVariable(new IdentificateurChaine("$zoro"), 
-                                   new Chaine("\"Zoro le héro\""));
+                                   new Chaine("\"Zoro le hÃ©ro\""));
         
-        // fixture 2 a 1 éléments unique
+        // fixture 2 a 1 Ã©lÃ©ments unique
         fixture[1].ajouterVariable(new IdentificateurChaine("$zer"), 
                                    new Chaine("\"blvzgr\""));
         
-        System.out.println("\tExécution du test de Contexte#raz()");
+        System.out.println("\tExÃ©cution du test de Contexte#raz()");
         for (Contexte aTester : fixture) {
             aTester.raz();
-            // toString doit être celui d'un contexte vide
+            // toString doit Ãªtre celui d'un contexte vide
             assertEquivalence(toStringVide, aTester.toString());
         }
     }
@@ -128,26 +128,26 @@ public class TestContexte {
      */
     public void testLireValeurVariable() {
 
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "Contexte#lireValeurVariable(Identificateur)");
         
-        // lire valeur défaut contexte vid
+        // lire valeur dÃ©faut contexte vid
         assertEquivalence(fixture[0].lireValeurVariable(
                 new IdentificateurChaine("$chaine")).getValeur(), "");
         assertEquivalence(fixture[0].lireValeurVariable(
                 new IdentificateurEntier("entier")).getValeur(), 
                                          Integer.valueOf(0));
         
-        // lire valeur par défaut dans contexte non vide
+        // lire valeur par dÃ©faut dans contexte non vide
         fixture[1].ajouterVariable(new IdentificateurChaine("$zoro"), 
-                new Chaine("\"Zoro le héro\""));
+                new Chaine("\"Zoro le hÃ©ro\""));
         
         assertEquivalence(fixture[1].lireValeurVariable(
                 new IdentificateurChaine("$chaine")).getValeur(), "");
         assertEquivalence(fixture[1].lireValeurVariable(
                 new IdentificateurEntier("entier")).getValeur(), 0);
         
-        // lire valeur qui existent déjà
+        // lire valeur qui existent dÃ©jÃ 
         fixture[1].ajouterVariable(new IdentificateurChaine("$chaine"), 
                                    new Chaine("\"blabla\""));
         fixture[1].ajouterVariable(new IdentificateurEntier("entier"), 
@@ -163,7 +163,7 @@ public class TestContexte {
                           new IdentificateurEntier("entier")).getValeur(), 25);
         assertEquivalence(fixture[1].lireValeurVariable(
                               new IdentificateurChaine("$zoro")).getValeur(), 
-                          "Zoro le héro");
+                          "Zoro le hÃ©ro");
 
         
     }

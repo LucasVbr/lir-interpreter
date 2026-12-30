@@ -10,18 +10,18 @@ import interpreteurlir.motscles.*;
 import interpreteurlir.programmes.Programme;
 
 /**
- * Essais des commandes (création + éxécution)
+ * Essais des commandes (crÃ©ation + Ã©xÃ©cution)
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class EssaiCommande {
 
     /**
      * Essais de commandes avec arguments invalides puis valides
-     * @param args non utilisé
+     * @param args non utilisÃ©
      */
     public static void main(String[] args) {
         Contexte contexte = new Contexte();
@@ -47,7 +47,7 @@ public class EssaiCommande {
             feedback(lancee);
         }
         
-        /* Commande valide et exécution */
+        /* Commande valide et exÃ©cution */
         System.out.println("? debut");
         feedback(new CommandeDebut("", contexte).executer());
         System.out.println("? defs");

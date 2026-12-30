@@ -19,11 +19,11 @@ import static info1.outils.glg.Assertions.*;
  * @author Sylvan Courtiol
  * @author Pierre Debas
  * @author Heia Dexter
- * @author Luc‡s Vabre
+ * @author Luc√†s Vabre
  */
 public class TestVariable {
     
-    /** Jeu d'identificateurs de chaÓne valides */
+    /** Jeu d'identificateurs de cha√Æne valides */
     private static final IdentificateurChaine[] ID_CHAINE = {
         new IdentificateurChaine("$a"),
         new IdentificateurChaine("$B"),
@@ -49,7 +49,7 @@ public class TestVariable {
         new IdentificateurEntier("PhilippePoutou2022")
     };
     
-    /** Jeu de chaÓnes valides */
+    /** Jeu de cha√Ænes valides */
     private static final Chaine[] VALEURS_CHAINE = {
         new Chaine(),
         new Chaine("\"arztyehjklmpoijhghnbghjklmpoiuytrf" 
@@ -63,7 +63,7 @@ public class TestVariable {
         new Chaine("\"titi\n\"")
     };
     
-    /** Jeu de variables chaÓne valides*/
+    /** Jeu de variables cha√Æne valides*/
     private static Variable[] fixtureChaine = new Variable[ID_CHAINE.length];   
     
     private static void fixtureReload() {
@@ -73,11 +73,11 @@ public class TestVariable {
     }
     
     /** 
-     * Test unitaire du constructeur Variable(Identificateur, LittÈral)
+     * Test unitaire du constructeur Variable(Identificateur, Litt√©ral)
      */
     public static void testVariableIdentificateurChaineLitteral() {
-        System.out.println("\tExÈcution du test de "
-                           + "Variable(Identificateur, LittÈral)");
+        System.out.println("\tEx√©cution du test de "
+                           + "Variable(Identificateur, Litt√©ral)");
         for (int noJeu = 0; noJeu < VALEURS_CHAINE.length; noJeu++) {
             try {
                 new Variable(ID_ENTIER[noJeu], VALEURS_CHAINE[noJeu]);
@@ -89,12 +89,12 @@ public class TestVariable {
     }
     
     /** 
-     * Test unitaire de getIdentificateur() d'une variable chaÓne
+     * Test unitaire de getIdentificateur() d'une variable cha√Æne
      */
     public static void testGetIdentificateurChaine() {
         fixtureReload();
         
-        System.out.println("\tExÈcution du test de getIdentificateur()");
+        System.out.println("\tEx√©cution du test de getIdentificateur()");
         
         for (int i = 0; i < VALEURS_CHAINE.length; i++ ) {
             assertTrue(ID_CHAINE[i].compareTo(fixtureChaine[i]
@@ -103,12 +103,12 @@ public class TestVariable {
     }
     
     /** 
-     * Test unitaire de getValeur() d'une variable chaÓne
+     * Test unitaire de getValeur() d'une variable cha√Æne
      */
     public static void testGetValeurChaine() {
         fixtureReload();
         
-        System.out.println("\tExÈcution du test de getValeur()");
+        System.out.println("\tEx√©cution du test de getValeur()");
         for (int i = 0; i < VALEURS_CHAINE.length; i++ ) {
             assertTrue(VALEURS_CHAINE[i]
                            .compareTo(fixtureChaine[i].getValeur()) == 0);
@@ -116,7 +116,7 @@ public class TestVariable {
     }
     
     /** 
-     * Test unitaire de setValeur() d'une chaÓne
+     * Test unitaire de setValeur() d'une cha√Æne
      */
     public static void testSetValeurChaine() {
         
@@ -124,13 +124,13 @@ public class TestVariable {
         
         final Chaine[] NOUVELLE_CHAINE = {
                 new Chaine("\"titi\""),
-                new Chaine("\"MathÈmatiques\""),
+                new Chaine("\"Math√©matiques\""),
                 new Chaine("\"!?9563Message\""),
                 new Chaine("\"test TESTS\""),
                 new Chaine("\"-5 + 962\"")
         };
         
-        System.out.println("\tExÈcution du test de setValeur()");
+        System.out.println("\tEx√©cution du test de setValeur()");
         for (int i = 0; i < NOUVELLE_CHAINE.length; i++) {
             fixtureChaine[i].setValeur(NOUVELLE_CHAINE[i]);
             assertTrue(NOUVELLE_CHAINE[i]
@@ -156,7 +156,7 @@ public class TestVariable {
                 "$MichelSardou = \"tata\t\"",
                 "$PhilippePoutou2022 = \"titi\n\""
         };
-        System.out.println("\tExÈcution du test de toString()");        
+        System.out.println("\tEx√©cution du test de toString()");        
         for (int noJeu = 0; noJeu < fixtureChaine.length; noJeu++ ) {
             assertEquivalence(fixtureChaine[noJeu].toString(), 
                               ATTENDUS[noJeu]);
@@ -177,7 +177,7 @@ public class TestVariable {
         = new Variable(new IdentificateurChaine("$z"),
                        new Chaine("\"Max\""));
 
-        System.out.println("\tExÈcution du test de compareTo");
+        System.out.println("\tEx√©cution du test de compareTo");
         for(int noJeu = 0;  noJeu < fixtureChaine.length; noJeu++) {
             assertTrue(fixtureChaine[noJeu].compareTo(REF_MIN) > 0);
             assertTrue(fixtureChaine[noJeu].compareTo(REF_MAX) < 0);

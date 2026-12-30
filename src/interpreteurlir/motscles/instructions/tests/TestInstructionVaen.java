@@ -31,10 +31,10 @@ public class TestInstructionVaen {
     /** Contexte global pour les tests */
     private final Contexte CONTEXTE = new Contexte();
 
-    /** Programme utilisé dans les tests */
+    /** Programme utilisÃ© dans les tests */
     private final Programme PROG_REFERENCE = new Programme();
 
-    /** Jeu de donnée d'InstructionRetour valides */
+    /** Jeu de donnÃ©e d'InstructionRetour valides */
     private final InstructionVaen[] FIXTURE = {
             new InstructionVaen("10", CONTEXTE),
             new InstructionVaen("9", CONTEXTE),
@@ -56,7 +56,7 @@ public class TestInstructionVaen {
                 " motus 5800",
                 "100000",
                 "-4",
-                "$$$$£££"
+                "$$$$Â£Â£Â£"
         };
 
         Expression.referencerContexte(CONTEXTE);
@@ -110,7 +110,7 @@ public class TestInstructionVaen {
         System.out.println("\tExecution du test de "
                 + "InstructionVaen#executer()");
         
-        /* Cas invalide : où le programme global est vide */
+        /* Cas invalide : oÃ¹ le programme global est vide */
         for(InstructionVaen instruction : FIXTURE) {
             try {
                 instruction.executer();
@@ -128,7 +128,7 @@ public class TestInstructionVaen {
         Expression.referencerContexte(CONTEXTE);
         
         System.out.println("Test visuel : Ne doit pas afficher "
-                           + "les étiquettes (25, 31, 40 )");
+                           + "les Ã©tiquettes (25, 31, 40 )");
         /* 1,10,13 -> 78, 89 (saute 25, 31, 40) */
         PROG_REFERENCE.ajouterLigne(new Etiquette(1),
                 new InstructionAffiche("\"1 \"", CONTEXTE));

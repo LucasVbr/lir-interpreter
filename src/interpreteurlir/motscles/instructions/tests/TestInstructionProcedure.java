@@ -31,7 +31,7 @@ public class TestInstructionProcedure {
     /** Contexte global pour les tests */
     private final Contexte CONTEXTE = new Contexte();
     
-    /** Jeu de donnée d'InstructionProcedure valides */
+    /** Jeu de donnÃ©e d'InstructionProcedure valides */
     private final InstructionProcedure[] FIXTURE = {
             new InstructionProcedure("    1    ", CONTEXTE),
             new InstructionProcedure("    10", CONTEXTE),
@@ -40,7 +40,7 @@ public class TestInstructionProcedure {
             new InstructionProcedure("99999", CONTEXTE)
     };
     
-    /** Programme utilisé dans les tests */
+    /** Programme utilisÃ© dans les tests */
     private final Programme PROG_REFERENCE = new Programme(); 
     
     /**

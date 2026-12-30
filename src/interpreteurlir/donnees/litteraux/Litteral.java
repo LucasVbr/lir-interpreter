@@ -5,21 +5,21 @@
 package interpreteurlir.donnees.litteraux;
 
 /**
- * Valeur littérale utilisée dans une expression.
- * Chaque littérale est reconnue par sont type.
+ * Valeur littÃ©rale utilisÃ©e dans une expression.
+ * Chaque littÃ©rale est reconnue par sont type.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public abstract class Litteral implements Comparable<Litteral> {  
         
-        /** valeur de ce littéral */
+        /** valeur de ce littÃ©ral */
         protected Object valeur;
         
         /** 
-         * Initialise ce littéral par défaut. 
+         * Initialise ce littÃ©ral par dÃ©faut. 
          */
         protected Litteral() {
                 super();
@@ -27,7 +27,7 @@ public abstract class Litteral implements Comparable<Litteral> {
 
         /** 
          * Initialise cette valeur avec un objet argument.
-         * @param valeur valeur du littéral à construire
+         * @param valeur valeur du littÃ©ral Ã  construire
          */
         public Litteral(Object valeur) {
                 super();

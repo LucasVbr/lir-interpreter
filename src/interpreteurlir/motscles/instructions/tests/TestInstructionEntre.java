@@ -26,7 +26,7 @@ public class TestInstructionEntre {
     private final Contexte CONTEXTE_GLB = new Contexte();
     
     /**
-     * Jeux de données de instructionEntre valides
+     * Jeux de donnÃ©es de instructionEntre valides
      */
     private InstructionEntre[] fixture = { 
             new InstructionEntre("$chaine     ", CONTEXTE_GLB),
@@ -41,7 +41,7 @@ public class TestInstructionEntre {
      */
     public void testInstructionEntreStringContexte() {
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                 + "InstructionEntre#InstructionEntre(String, Contexte)");
         
         final Contexte CONTEXTE = new Contexte();
@@ -85,7 +85,7 @@ public class TestInstructionEntre {
             "entre $chaine", "entre $toto", "entre entier", "entre resultat"
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "InstructionEntre#toString()");
         
         for (int numTest = 0 ; numTest < TEXTE_ATTENDU.length ; numTest++) {

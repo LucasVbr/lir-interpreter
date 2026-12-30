@@ -16,16 +16,16 @@ import interpreteurlir.programmes.Etiquette;
 import interpreteurlir.programmes.Programme;
 
 /**
- * Tests unitaires de l'instruction stop de l'interpréteur LIR.
+ * Tests unitaires de l'instruction stop de l'interprÃ©teur LIR.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestInstructionStop {
     
-    /** Contexte d'exécution nécessaire à instanciation */
+    /** Contexte d'exÃ©cution nÃ©cessaire Ã  instanciation */
     private static final Contexte CONTEXTE_TESTS = new Contexte();
     
     /** Instruction stop valide */
@@ -44,7 +44,7 @@ public class TestInstructionStop {
             "entier = 2 + 3"
         };
         
-        System.out.println("\tExécution du test de InstructionStop"
+        System.out.println("\tExÃ©cution du test de InstructionStop"
                            + "(String, Contexte)");
         for (String aTester : INVALIDES) {
             try {
@@ -59,7 +59,7 @@ public class TestInstructionStop {
     /** Test de executer() */
     public static void testExecuter() {
         Programme pgmTest = new Programme();
-        System.out.println("\tExécution du test de executer()\nTest Visuels\n");
+        System.out.println("\tExÃ©cution du test de executer()\nTest Visuels\n");
         Commande.referencerProgramme(pgmTest);
         Expression.referencerContexte(CONTEXTE_TESTS);
         pgmTest.ajouterLigne(new Etiquette(10), 
@@ -86,7 +86,7 @@ public class TestInstructionStop {
     public static void testToString() {
         
         final String ATTENDUE = "stop";
-        System.out.println("\tExécution du test de toString()");
+        System.out.println("\tExÃ©cution du test de toString()");
         for (InstructionStop valide : FIXTURE)
              assertTrue(valide.toString().compareTo(ATTENDUE) == 0);
     }

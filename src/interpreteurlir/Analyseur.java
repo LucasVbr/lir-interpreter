@@ -13,11 +13,11 @@ import interpreteurlir.motscles.instructions.Instruction;
 import interpreteurlir.programmes.*;
 
 /**
- * Analyseur de l'entrée standard du programme interpréteur LIR.
+ * Analyseur de l'entrÃ©e standard du programme interprÃ©teur LIR.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class Analyseur {
@@ -31,7 +31,7 @@ public class Analyseur {
     /** Message feedback not ok */
     public static final String NOK_FEEDBACK = "nok : ";
     
-    /** analyseur de l'entrée standard */
+    /** analyseur de l'entrÃ©e standard */
     private Scanner entree;
     
     /** contexte de cet analyseur */
@@ -53,7 +53,7 @@ public class Analyseur {
     }
 
     /**
-     * Lance la boucle qui demande puis exécute des commandes ou instructions
+     * Lance la boucle qui demande puis exÃ©cute des commandes ou instructions
      * saisies par l'utilisateur.
      */
     public void mainLoop() {
@@ -68,7 +68,7 @@ public class Analyseur {
             System.out.print(INVITE);
             ligneSaisie = entree.nextLine().trim();
             
-            /* Instruction avec étiquette */
+            /* Instruction avec Ã©tiquette */
             if (!ligneSaisie.isBlank() 
                     && Character.isDigit(ligneSaisie.charAt(0))) {
                 decoupage = ligneSaisie.split(" ", 2);
@@ -89,11 +89,11 @@ public class Analyseur {
     }
     
     /**
-     * Ajoute une ligne de code (étiquette associée à une instruction) 
-     * au programme chargé.
-     * @param texteEtiquette représentation texte de l'étiquette
-     * @param motCle mot clé de l'instruction
-     * @param arguments reste de la ligne saisie après le mot clé
+     * Ajoute une ligne de code (Ã©tiquette associÃ©e Ã  une instruction) 
+     * au programme chargÃ©.
+     * @param texteEtiquette reprÃ©sentation texte de l'Ã©tiquette
+     * @param motCle mot clÃ© de l'instruction
+     * @param arguments reste de la ligne saisie aprÃ¨s le mot clÃ©
      */
     private void editerProgramme(String texteEtiquette, String motCle, 
                                  String arguments) {
@@ -125,10 +125,10 @@ public class Analyseur {
     }
 
     /**
-     * Recherche la commande et exécute cette commande si présente.
+     * Recherche la commande et exÃ©cute cette commande si prÃ©sente.
      * Affiche un feedback si la commande ne s'en occupe pas ou erreur.
-     * @param motCle chaîne contenant le mot clé de la commande/instruction
-     * @param arguments reste de la ligne saisie après le mot clé
+     * @param motCle chaÃ®ne contenant le mot clÃ© de la commande/instruction
+     * @param arguments reste de la ligne saisie aprÃ¨s le mot clÃ©
      */
     private void executerCommande(String motCle, String arguments) {
         Class<?> aExecuter;
@@ -160,9 +160,9 @@ public class Analyseur {
     }
 
     /**
-     * Affiche feedback de bon déroulement 
+     * Affiche feedback de bon dÃ©roulement 
      * d'une commande si celle ci n'affiche rien.
-     * @param afficheRien true si feedback déjà fait par la commande sinon false 
+     * @param afficheRien true si feedback dÃ©jÃ  fait par la commande sinon false 
      */
     private static void feedback(boolean afficheRien) {
         if (!afficheRien) {
@@ -171,21 +171,21 @@ public class Analyseur {
     }
 
     /**
-     * Recherche la commande ou instruction correspondant au mot clé.
-     * <ul><li>Les commandes doivent être 
+     * Recherche la commande ou instruction correspondant au mot clÃ©.
+     * <ul><li>Les commandes doivent Ãªtre 
      *         dans le package interpreteurlir.motscles</li>
-     *     <li>Les instructions doivent être 
+     *     <li>Les instructions doivent Ãªtre 
      *         dans le package interpreteurlir.motscles.instructions</li>
      * <ul>
-     * La classe correspondant doit avoir un nom qui se finit avec le mot clé
-     * (première lettre en majuscule)
-     * @param motCle mot clé de la commande/ instruction
+     * La classe correspondant doit avoir un nom qui se finit avec le mot clÃ©
+     * (premiÃ¨re lettre en majuscule)
+     * @param motCle mot clÃ© de la commande/ instruction
      * @return Classe de cette commande.
      * @throws InterpreteurException si motCle est vide, null ou non reconnue
      */
     private static Class<?> rechercheCommande(String motCle) {
         final String ERREUR_VIDE = "ligne vide";
-        final String ERREUR_INCONNU = "mot clé inconnu";
+        final String ERREUR_INCONNU = "mot clÃ© inconnu";
         final String CLASS_PATH_CMD = "interpreteurlir.motscles.Commande";
         final String CLASS_PATH_INST = 
                 "interpreteurlir.motscles.instructions.Instruction";
@@ -214,19 +214,19 @@ public class Analyseur {
     }
     
     /**
-     * Recherche l'instruction correspondant au mot clé.
-     * <ul><li>Les instructions doivent être 
+     * Recherche l'instruction correspondant au mot clÃ©.
+     * <ul><li>Les instructions doivent Ãªtre 
      *         dans le package interpreteurlir.motscles.instructions</li>
      * </ul>
-     * La classe correspondant doit avoir un nom qui se finit avec le mot clé
-     * (première lettre en majuscule)
-     * @param motCle mot clé de l'instruction
+     * La classe correspondant doit avoir un nom qui se finit avec le mot clÃ©
+     * (premiÃ¨re lettre en majuscule)
+     * @param motCle mot clÃ© de l'instruction
      * @return Classe de cette instruction.
      * @throws InterpreteurException si motCle est vide, null ou non reconnue
      */
     public static Class<?> rechercheInstruction(String motCle) {
         final String ERREUR_VIDE = "ligne vide";
-        final String ERREUR_INCONNU = "mot clé inconnu";
+        final String ERREUR_INCONNU = "mot clÃ© inconnu";
         final String CLASS_PATH_INST = 
                 "interpreteurlir.motscles.instructions.Instruction";
         
@@ -250,14 +250,14 @@ public class Analyseur {
     }
 
     /**
-     * Lancement de l'interpréteur LIR.
-     * Un analyseur est créé.
-     * @param args non utilisé
+     * Lancement de l'interprÃ©teur LIR.
+     * Un analyseur est crÃ©Ã©.
+     * @param args non utilisÃ©
      */
     public static void main(String[] args) {
         final String MESSAGE_LANCEMENT = 
-                "Interpréteur Langage IUT de Rodez, bienvenue !\n"
-                + "Entrez vos commandes et instructions après l’invite "
+                "InterprÃ©teur Langage IUT de Rodez, bienvenue !\n"
+                + "Entrez vos commandes et instructions aprÃ¨s lâ€™invite "
                 + INVITE + "\n";
         
         System.out.println(MESSAGE_LANCEMENT);

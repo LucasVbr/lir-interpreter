@@ -1,4 +1,4 @@
-// Classe testée passé en abstract
+// Classe testÃ©e passÃ© en abstract
 
 ///**
 // * TestCommande.java                              7 mai 2021
@@ -18,7 +18,7 @@
 // * @author Nicolas Caminade
 // * @author Sylvan Courtiol
 // * @author Pierre Debas
-// * @author Heïa Dexter
+// * @author HeÃ¯a Dexter
 // * @author Lucas Vabre
 // */
 //public class TestCommande {
@@ -42,7 +42,7 @@
 //        
 //        boolean[] resultatAttendu = { false, true, true, false };
 //        
-//        System.out.println("\tExécution du test de "
+//        System.out.println("\tExÃ©cution du test de "
 //                + "Commande#referencerProgramme(Programme)");
 //        for (int numTest = 0 ; numTest < programmes.length ;  numTest++) {
 //            assertTrue(   Commande.referencerProgramme(programmes[numTest]) 
@@ -55,7 +55,7 @@
 //     */
 //    public void testCommandeStringContexte() {
 //        System.out.println(
-//                "\tExécution du test de Commande#Commande(String, Contexte)");
+//                "\tExÃ©cution du test de Commande#Commande(String, Contexte)");
 //        
 //        /* Tests Commande invalide */
 //        String[] arguments = { null, null, "" };
@@ -82,7 +82,7 @@
 //     * Tests unitaires de {@link Commande#executer()}
 //     */
 //    public void testExecuter() {
-//        System.out.println("\tExécution du test de Commande#executer()");
+//        System.out.println("\tExÃ©cution du test de Commande#executer()");
 //        for (Commande aTester : fixture) {
 //            assertFalse(aTester.executer());
 //        }

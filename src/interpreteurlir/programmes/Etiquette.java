@@ -7,36 +7,36 @@ package interpreteurlir.programmes;
 import interpreteurlir.InterpreteurException;
 
 /**
- * Etiquette permettant de définir les ordres d'exécution 
+ * Etiquette permettant de dÃ©finir les ordres d'exÃ©cution 
  * des instructions d'un programme.
- * Le compteur ordinal pointe vers une étiquette.
+ * Le compteur ordinal pointe vers une Ã©tiquette.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class Etiquette implements Comparable<Etiquette> {
 
-    /** Valeur minimale d'une étiquette */
+    /** Valeur minimale d'une Ã©tiquette */
     public static final int VALEUR_ETIQUETTE_MIN = 1;
     
-    /** Valeur maximale d'une étiquette */
+    /** Valeur maximale d'une Ã©tiquette */
     public static final int VALEUR_ETIQUETTE_MAX = 99999;
     
-    /** Message d'erreur pour une étiquette invalide */
+    /** Message d'erreur pour une Ã©tiquette invalide */
     private static final String MSG_INVALIDE = 
-            "valeur invalide pour une étiquette";
+            "valeur invalide pour une Ã©tiquette";
     
-    /** valeur de cette étiquette */
+    /** valeur de cette Ã©tiquette */
     private int valeur;
     
     /**
-     * Initialise une étiquette qui défini l'ordre d'exécution 
-     * d'une instruction à partir d'un entier
-     * @param valeur valeur de l'étiquette
+     * Initialise une Ã©tiquette qui dÃ©fini l'ordre d'exÃ©cution 
+     * d'une instruction Ã  partir d'un entier
+     * @param valeur valeur de l'Ã©tiquette
      * @throws InterpreteurException si valeur n'appartient pas 
-     *         à [ VALEUR_ETIQUETTE_MIN, VALEUR_ETIQUETTE_MAX ]
+     *         Ã  [ VALEUR_ETIQUETTE_MIN, VALEUR_ETIQUETTE_MAX ]
      */
     public Etiquette(int valeur) {
         super();
@@ -48,11 +48,11 @@ public class Etiquette implements Comparable<Etiquette> {
     }
     
     /**
-     * Initialise une étiquette qui défini l'ordre d'exécution 
-     * d'une instruction à partir d'un entier dans une chaîne de texte
-     * @param valeur chaîne contenant la valeur de l'étiquette
+     * Initialise une Ã©tiquette qui dÃ©fini l'ordre d'exÃ©cution 
+     * d'une instruction Ã  partir d'un entier dans une chaÃ®ne de texte
+     * @param valeur chaÃ®ne contenant la valeur de l'Ã©tiquette
      * @throws InterpreteurException si l'entier de valeur n'appartient pas 
-     *         à [ VALEUR_ETIQUETTE_MIN, VALEUR_ETIQUETTE_MAX ]
+     *         Ã  [ VALEUR_ETIQUETTE_MIN, VALEUR_ETIQUETTE_MAX ]
      */
     public Etiquette(String valeur) {
         super();

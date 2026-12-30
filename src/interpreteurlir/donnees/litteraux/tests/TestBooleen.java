@@ -8,7 +8,7 @@ import interpreteurlir.donnees.litteraux.Booleen;
 import static info1.outils.glg.Assertions.*;
 
 /** 
- * Tests unitaires des méthodes de la classe Booleen
+ * Tests unitaires des mÃ©thodes de la classe Booleen
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -41,7 +41,7 @@ public class TestBooleen {
             false,
             true
         };
-        System.out.println("\tExécution du test de getValeur");
+        System.out.println("\tExÃ©cution du test de getValeur");
         for (int i = 0 ; i < ATTENDUS.length ; i++) {
             assertTrue(ATTENDUS[i].compareTo(FIXTURE[i].getValeur())
                        == 0);

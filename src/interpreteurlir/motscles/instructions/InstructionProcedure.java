@@ -9,8 +9,8 @@ import interpreteurlir.InterpreteurException;
 import interpreteurlir.programmes.Etiquette;
 
 /**
- * Instruction qui transfère l'exécution au numéro d'étiquette spécifié
- * et reprendra en séquence lorsque la procédure sera terminée
+ * Instruction qui transfÃ¨re l'exÃ©cution au numÃ©ro d'Ã©tiquette spÃ©cifiÃ©
+ * et reprendra en sÃ©quence lorsque la procÃ©dure sera terminÃ©e
  * (instruction retour)
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -21,21 +21,21 @@ import interpreteurlir.programmes.Etiquette;
  */
 public class InstructionProcedure extends Instruction {
     
-    /** Etiquette désignant le début de la procedure à exécuter */
+    /** Etiquette dÃ©signant le dÃ©but de la procedure Ã  exÃ©cuter */
     private Etiquette debutProcedure;
     
     /**
-     * Initialise une procédure avec une étiquette en argument.
-     * @param arguments Représentation texte d'une étiquette
+     * Initialise une procÃ©dure avec une Ã©tiquette en argument.
+     * @param arguments ReprÃ©sentation texte d'une Ã©tiquette
      * @param contexte  Contexte de la session de l'interpreteur LIR
      * @throws InterpreteurException Si un arguments ne corresponds
-     *                               pas a une étiquette valide
+     *                               pas a une Ã©tiquette valide
      * @throws NullPointerException  Si contexte ou argument est null
      */
     public InstructionProcedure(String arguments, Contexte contexte) {
         super(arguments, contexte);
         
-        final String ERREUR_ARG = "usage procedure <étiquette>";
+        final String ERREUR_ARG = "usage procedure <Ã©tiquette>";
         
         if(arguments.isBlank()) {
             throw new InterpreteurException(ERREUR_ARG);
@@ -54,15 +54,15 @@ public class InstructionProcedure extends Instruction {
     
     /**
      * Execution de l'instruction :
-     * Appel d'une procedure située à l'étiquette de l'instruction.
+     * Appel d'une procedure situÃ©e Ã  l'Ã©tiquette de l'instruction.
      * L'appel s'empile sur le contexte appellant pour ce qui est du
      * compteur ordinal.
-     * @return false car aucun feedback affiché directement
-     * @throws RuntimeException si un programme n'est pas référencé en membre
+     * @return false car aucun feedback affichÃ© directement
+     * @throws RuntimeException si un programme n'est pas rÃ©fÃ©rencÃ© en membre
      *                          de classe de Commande.
      */
     public boolean executer() {
-        final String ERREUR_REFERENCEMENT = "Le programme doit être référencé "
+        final String ERREUR_REFERENCEMENT = "Le programme doit Ãªtre rÃ©fÃ©rencÃ© "
                                             + "dans la classe commande";
         
         if (programmeGlobal == null) {

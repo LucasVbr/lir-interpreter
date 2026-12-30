@@ -19,12 +19,12 @@ import interpreteurlir.expressions.ExpressionEntier;
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class TestExpressionEntier {
     
-    /* jeu de test d'expressions entières valides */
+    /* jeu de test d'expressions entiÃ¨res valides */
     private static final ExpressionEntier[] FIXTURE = {
         new ExpressionEntier("entier = 2 + 3"),
         new ExpressionEntier("entier=2*3"),
@@ -58,13 +58,13 @@ public class TestExpressionEntier {
             "resultat = 30.2",
             "resultat = 10 / 2.0",
             
-            /* Nombre incorrect d'opérandes */
+            /* Nombre incorrect d'opÃ©randes */
             "resultat = 10 * 5 + 3",
             "famille = marcel + jean + albert",
             "divisionRatee = 5 /",
             "ratee=*7",
         };
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "ExpressionEntier#ExpressionEntier(String)");
         for (String invalide : INVALIDES) {
             try {
@@ -97,10 +97,10 @@ public class TestExpressionEntier {
             new Entier(0)   // Bouchon
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "ExpressionEntier#calculer()");
         
-        /* Exception levée si contexte non référencé */
+        /* Exception levÃ©e si contexte non rÃ©fÃ©rencÃ© */
         try {
             FIXTURE[0].calculer();
             echec();
@@ -109,8 +109,8 @@ public class TestExpressionEntier {
         }
         
         /* 
-         * Création contexte (avec marcel = 0 j34n = 1 et pi3rr3 = 2) et 
-         * référencement 
+         * CrÃ©ation contexte (avec marcel = 0 j34n = 1 et pi3rr3 = 2) et 
+         * rÃ©fÃ©rencement 
          */
         Contexte contexteGlobal = new Contexte();
         contexteGlobal.ajouterVariable(new IdentificateurEntier("marcel"),
@@ -154,7 +154,7 @@ public class TestExpressionEntier {
                 "modulo = 12 % 0"
         };
         
-        System.out.println("\tExécution du test de "
+        System.out.println("\tExÃ©cution du test de "
                            + "ExpressionEntier#toString()");
         
         for (int i = 0 ; i < FIXTURE.length ; i++) {

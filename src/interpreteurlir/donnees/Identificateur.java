@@ -33,21 +33,21 @@ public abstract class Identificateur implements Comparable<Identificateur> {
         identificateur = identificateur.trim();
         if(!isIdentificateur(identificateur)) {
             throw new InterpreteurException(identificateur
-                                            + " produit un résultat inattendu");
+                                            + " produit un rÃ©sultat inattendu");
         }
 
         nom = identificateur;
     }
 
     /**
-     * Prédicat qui vérifie si une chaîne correspond à un identificateur
+     * PrÃ©dicat qui vÃ©rifie si une chaÃ®ne correspond Ã  un identificateur
      * <ul>
-     *     <li>Longueur comprise entre 1 et 24 caractères</li>
-     *     <li>N'est pas une chaîne vide</li>
+     *     <li>Longueur comprise entre 1 et 24 caractÃ¨res</li>
+     *     <li>N'est pas une chaÃ®ne vide</li>
      *     <li>N'est pas null</li>
      * </ul>
-     * @param aTester chaîne à tester
-     * @return true si le prédicat est vérifié
+     * @param aTester chaÃ®ne Ã  tester
+     * @return true si le prÃ©dicat est vÃ©rifiÃ©
      *         false sinon
      */
     public static boolean isIdentificateur(String aTester) {
@@ -59,9 +59,9 @@ public abstract class Identificateur implements Comparable<Identificateur> {
     }
 
     /**
-     * Supprime le caractère $ si il est présent en premier dans la chaîne
+     * Supprime le caractÃ¨re $ si il est prÃ©sent en premier dans la chaÃ®ne
      * @param chaine a modifier
-     * @return la chaîne modifiée
+     * @return la chaÃ®ne modifiÃ©e
      */
     public static String removeDollar(String chaine) {
         if(chaine.charAt(0) == '$') return chaine.substring(1);
@@ -69,9 +69,9 @@ public abstract class Identificateur implements Comparable<Identificateur> {
     }
 
     /**
-     * Prédicat testant si une chaîne est composée de chiffre ou de lettres
-     * @param aTester chaîne a tester
-     * @return true si le prédicat est vérifié
+     * PrÃ©dicat testant si une chaÃ®ne est composÃ©e de chiffre ou de lettres
+     * @param aTester chaÃ®ne a tester
+     * @return true si le prÃ©dicat est vÃ©rifiÃ©
      *         false sinon
      */
     public static boolean isAlphanumerique(String aTester) {

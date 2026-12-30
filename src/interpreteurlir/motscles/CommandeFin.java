@@ -9,21 +9,21 @@ import interpreteurlir.InterpreteurException;
 
 /**
  * La commande fin n'a aucun argument.
- * Lors de son exécution, elle permet de quitter l'interpreteur en affichant un
+ * Lors de son exÃ©cution, elle permet de quitter l'interpreteur en affichant un
  * message d'aurevoir.
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
  * @author Pierre Debas
- * @author Heïa Dexter
+ * @author HeÃ¯a Dexter
  * @author Lucas Vabre
  */
 public class CommandeFin extends Commande {
 
     /**
      * Initialise une commande fin qui est sans arguments.
-     * @param arguments arguments de fin soit chaîne blanche ou vide
-     * @param contexte référence du contexte global
-     * @throws InterpreteurException si arguments n'est pas une chaîne blanche
+     * @param arguments arguments de fin soit chaÃ®ne blanche ou vide
+     * @param contexte rÃ©fÃ©rence du contexte global
+     * @throws InterpreteurException si arguments n'est pas une chaÃ®ne blanche
      * @throws NullPointerException si contexte ou arguments est null
      */
     public CommandeFin(String arguments, Contexte contexte) {
@@ -37,14 +37,14 @@ public class CommandeFin extends Commande {
     }
     
     /**
-     * Commande d'exécution de la commande.
+     * Commande d'exÃ©cution de la commande.
      * Quitte l'interpreteur en affichant un message d'aurevoir.
      * @return true si la commande affiche un feedback directement sur la sortie
      *         standard, sinon false
      */
     @Override
     public boolean executer() {
-        final String MESSAGE_AUREVOIR = "Au revoir, à bientôt !";
+        final String MESSAGE_AUREVOIR = "Au revoir, Ã  bientÃ´t !";
         
         System.out.println(MESSAGE_AUREVOIR);
         System.exit(0);

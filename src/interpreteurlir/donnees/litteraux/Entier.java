@@ -8,7 +8,7 @@ import interpreteurlir.ExecutionException;
 import interpreteurlir.InterpreteurException;
 
 /**
- * Constante littérale de type entier
+ * Constante littÃ©rale de type entier
  * 
  * @author Nicolas Caminade
  * @author Sylvan Courtiol
@@ -19,8 +19,8 @@ import interpreteurlir.InterpreteurException;
 public class Entier extends Litteral {
     
     /** 
-     * Initialisation de cet entier avec une valeur passée en argument
-     * @param unEntier valeur de l'entier à construire
+     * Initialisation de cet entier avec une valeur passÃ©e en argument
+     * @param unEntier valeur de l'entier Ã  construire
      */
     public Entier(int unEntier) {
     
@@ -28,8 +28,8 @@ public class Entier extends Litteral {
     }
 
     /** 
-     * Initialisation de cet entier avec une valeur passée en argument
-     * @param uneValeur chaîne contenant l'entier à construire
+     * Initialisation de cet entier avec une valeur passÃ©e en argument
+     * @param uneValeur chaÃ®ne contenant l'entier Ã  construire
      */
     public Entier(String uneValeur) {
         if (!isEntier(uneValeur)) {
@@ -41,8 +41,8 @@ public class Entier extends Litteral {
     }
     
     /** 
-     * Prédicat de validité d'une chaîne en tant que nombre entier signé
-     * @param uneValeur la chaîne à tester
+     * PrÃ©dicat de validitÃ© d'une chaÃ®ne en tant que nombre entier signÃ©
+     * @param uneValeur la chaÃ®ne Ã  tester
      * @return true si uneValeur est un entier sinon false
      */
     public static boolean isEntier(String uneValeur) {
@@ -73,11 +73,11 @@ public class Entier extends Litteral {
     }
 
     /** 
-     * Compare cet entier à un autre entier
-     * @param autre entier avec lequel this est comparé
+     * Compare cet entier Ã  un autre entier
+     * @param autre entier avec lequel this est comparÃ©
      * @return une {@code valeur < 0} lorsque {@code autre > cet entier}
      *         une {@code valeur > 0} lorsque {@code autre < cet entier}
-     *         une {@code valeur = 0} lorsque autre et cet entier sont égaux
+     *         une {@code valeur = 0} lorsque autre et cet entier sont Ã©gaux
      */
     public int compareTo(Entier autre) {
         return ((Integer) valeur).compareTo(autre.getValeur());
@@ -98,7 +98,7 @@ public class Entier extends Litteral {
      * Soustraction de deux entiers
      * @param premier Entier
      * @param second Entier
-     * @return le résultat de premier auquel on soustrait second
+     * @return le rÃ©sultat de premier auquel on soustrait second
      */
     public static Entier soustrait(Entier premier, Entier second) {
         return new Entier((int) premier.getValeur() - (int) second.getValeur());
@@ -109,7 +109,7 @@ public class Entier extends Litteral {
      * Multiplication de deux entiers
      * @param premier Entier
      * @param second Entier
-     * @return le résultat de premier multiplié par second
+     * @return le rÃ©sultat de premier multipliÃ© par second
      */
     public static Entier multiplie(Entier premier, Entier second) {
         return new Entier((int) premier.getValeur() * (int) second.getValeur());
